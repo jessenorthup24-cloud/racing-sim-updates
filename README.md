@@ -11,4 +11,4 @@ next time the app opens. Source lives in the private Racing-sim repo.
 
 | Pack | Build | Needs APK build | Source commit |
 |---|---|---|---|
-| packs/build-6.pck | 6 | 4 (0.1.3) | 227b19678a3466a9ea4a78fe98aa3f44e4913a19 |
+| packs/build-7.pck | 7 | 4 (0.1.3) | 67ad68e63bbe52df259d0152769bf81d21249e3f |
