@@ -1,1 +1,6 @@
-{"build": 10, "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-10.pck", "notes": "Build 10: clear roads on Riviera, Old City and Corniche, front wheels turn, working headlights, brake and reversing lights, settings in the pause menu", "min_apk": 9}
+{
+  "build": 11,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-11.pck",
+  "notes": "Build 11: 108 track variants (day, evening, night; dry, rain, fog; both directions) to unlock in Quick race",
+  "min_apk": 9
+}
