@@ -1,6 +1,6 @@
 {
-  "build": 22,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-22.pck",
-  "notes": "Career events now take only cars rated in that class, and rivals are in that class too.",
+  "build": 23,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-23.pck",
+  "notes": "Steadier frame rate: lighter High, less physics work per frame, and the game draws less on its own when the phone can't keep up.",
   "min_apk": 9
 }
