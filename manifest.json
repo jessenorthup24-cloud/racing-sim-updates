@@ -1,8 +1,8 @@
 {
-  "build": 37,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-37.pck",
-  "notes": "Weightier drifts: the tail swings round with momentum, a lift or brake before the entry helps, and overdoing it spins.",
+  "build": 38,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-38.pck",
+  "notes": "Win a race and confetti cannons fire on both sides of the road with a big YOU WIN! banner. The speedometer is now one needle dial at the bottom for the launch and the whole race.",
   "min_apk": 9,
-  "size": 22773872,
-  "sha256": "ae815f91b33e57f623e7d7266e2618f492496bd9bbe128e189bbf5cf5b28b438"
+  "size": 22826512,
+  "sha256": "e80c47bd7ab4de3f7d1ad38df37a389b5f7bbd512c9f363e2a61533c9112ba39"
 }
