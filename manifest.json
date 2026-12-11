@@ -1,8 +1,8 @@
 {
-  "build": 36,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-36.pck",
-  "notes": "Black showroom with floor lights round the car. Drag: Throttle turns into Shift after the launch, and the camera cuts between angles.",
+  "build": 37,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-37.pck",
+  "notes": "Weightier drifts: the tail swings round with momentum, a lift or brake before the entry helps, and overdoing it spins.",
   "min_apk": 9,
-  "size": 22772736,
-  "sha256": "150e0fa4c809b2714eb8c0d060387754d5cef58a09ca41fda22f4f1444667895"
+  "size": 22773872,
+  "sha256": "ae815f91b33e57f623e7d7266e2618f492496bd9bbe128e189bbf5cf5b28b438"
 }
