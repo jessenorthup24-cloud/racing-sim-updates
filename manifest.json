@@ -1,6 +1,6 @@
 {
-  "build": 25,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-25.pck",
-  "notes": "Better skies and cities: soft clouds lit by the sun that fade into the haze, a different sky on each circuit, a distant skyline of real-looking districts with stepped towers and masts, glass that reflects the sky, and windows that no longer shimmer or speckle.",
+  "build": 26,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-26.pck",
+  "notes": "Drift campaign: 20 timed drift events in five tiers (D to S). Score points from angle and speed, link slides for a bigger multiplier, beat bronze, silver and gold targets. Your best run drives as a ghost on retries and in the replay.",
   "min_apk": 9
 }
