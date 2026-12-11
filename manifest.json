@@ -1,8 +1,8 @@
 {
-  "build": 39,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-39.pck",
-  "notes": "Your race winnings now count up line by line and pour into your credits. New driver profile: tap your emblem at the top of the menu to set your name and pick from 82 emblems, shown in results and on name tags over nearby rivals.",
+  "build": 40,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-40.pck",
+  "notes": "The Speed Demon word badge is back in the emblem picker.",
   "min_apk": 9,
-  "size": 25535600,
-  "sha256": "a24c0c2622d3f833b8dfe597b34581678da6f2caaea9dfcbb2234aeb285362c0"
+  "size": 25564336,
+  "sha256": "d3c5dab96a4b0a6f7dba21852a6dfd0195e3bb60d14567daffb79f57a0236701"
 }
