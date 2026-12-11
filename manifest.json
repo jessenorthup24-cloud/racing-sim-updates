@@ -1,6 +1,6 @@
 {
-  "build": 26,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-26.pck",
-  "notes": "Drift campaign: 20 timed drift events in five tiers (D to S). Score points from angle and speed, link slides for a bigger multiplier, beat bronze, silver and gold targets. Your best run drives as a ghost on retries and in the replay.",
+  "build": 27,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-27.pck",
+  "notes": "Handling polish: steering stays steady through fast bends, hard braking keeps tall and short cars straight, and tall hatchbacks and SUVs no longer slowly spin in long corners.",
   "min_apk": 9
 }
