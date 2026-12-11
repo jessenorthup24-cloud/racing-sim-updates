@@ -1,8 +1,8 @@
 {
-  "build": 58,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-58.pck",
-  "notes": "Save photo now goes to your gallery (Pictures, Apex GT) with the Apex GT logo in the corner.",
+  "build": 59,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-59.pck",
+  "notes": "Corners: more grip while your car is gripping, fewer spins when you lift, and the racing line's braking colours leave a little margin.",
   "min_apk": 9,
-  "size": 25629296,
-  "sha256": "8b0f8f5c5791ee9e19efc67b488b4db49df7c3630edfe0a7e3254d3cad4a07a9"
+  "size": 25630048,
+  "sha256": "2ad9bfc94d5e39a9970f1df2464c7b11d02e43a109a6e9528d1f614281fe9b1e"
 }
