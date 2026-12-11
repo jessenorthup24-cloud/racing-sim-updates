@@ -1,6 +1,6 @@
 {
-  "build": 20,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-20.pck",
-  "notes": "Racing music: six original tracks (trap, Euro house, hip hop, drift phonk, UK drill, synthwave), shuffled in races and menus, with a Music volume slider in Settings.",
+  "build": 21,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-21.pck",
+  "notes": "Trees and bushes now stay behind the fences on every track. Also has the racing music from update 20.",
   "min_apk": 9
 }
