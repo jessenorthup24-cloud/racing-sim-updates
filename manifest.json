@@ -1,8 +1,8 @@
 {
-  "build": 51,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-51.pck",
-  "notes": "High quality is lighter: cheaper shadows with the same sharpness, and smarter frame rate steps.",
+  "build": 52,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-52.pck",
+  "notes": "Finishing a championship now gets its own moment: a trophy, CHAMPION or your place, and your season in numbers.",
   "min_apk": 9,
-  "size": 25595488,
-  "sha256": "3f6067334c7ce0018f97b12c1996cd8c8075b35227912c7243f65c4b23a34c81"
+  "size": 25601392,
+  "sha256": "66f28afe746dd8aae5fc5cd5f4a719149f15c1ce5eb2616f995d66e230ef473b"
 }
