@@ -1,6 +1,6 @@
 {
-  "build": 32,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-32.pck",
-  "notes": "Smoother frame rate: the start lights and the big wheel take far less to draw, and trees far away stop drawing. Loud moments no longer crackle, and road cars clunk softly on each upshift.",
+  "build": 33,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-33.pck",
+  "notes": "Drag racing: five classes of head to head runs with a boss in each, a side-on view, launch in the green and timed shifts. The start rev gauge is now a dial with a needle, and the sunset sky is fixed.",
   "min_apk": 9
 }
