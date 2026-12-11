@@ -1,8 +1,8 @@
 {
-  "build": 34,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-34.pck",
-  "notes": "Updates now wait for you: a card in the menu shows what is new, with a Download button and a Restart button. The drag shift meter is a needle dial now, and the car showroom has a new studio look.",
+  "build": 35,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-35.pck",
+  "notes": "Series cards now picture each type of car, plus your car that fits. A Series round tells you when your car is out of the class because of its upgrades. The menu is bigger and stays clear of the camera cutout.",
   "min_apk": 9,
-  "size": 22765920,
-  "sha256": "dcdc408c20bc8fe695ef3a481424969e20d42c9287996463fcbf7743224d48af"
+  "size": 22771232,
+  "sha256": "cdc41251253609aa014c4d485bac88c02578787239905df83eda5a912bbb6346"
 }
