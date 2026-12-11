@@ -1,6 +1,6 @@
 {
-  "build": 28,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-28.pck",
-  "notes": "Opponents and race flow: rival cars hold their line through fast bends instead of running wide into the walls, brake properly for tight chicanes so there are far fewer pile-ups, the results list keeps unfinished cars in their order on the road, and car sounds are lighter on the phone.",
+  "build": 29,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-29.pck",
+  "notes": "Career and championships: after every championship round the results show the standings, your place and the points everyone scored, and drivers level on points are split by wins. Quick race remembers your last choices, and Series cards show whether a car of yours fits the next round.",
   "min_apk": 9
 }
