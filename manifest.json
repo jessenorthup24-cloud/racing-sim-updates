@@ -1,8 +1,8 @@
 {
-  "build": 54,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-54.pck",
-  "notes": "Settings has Calibrate tilt: set straight, set full lock, then try it on a live wheel.",
+  "build": 55,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-55.pck",
+  "notes": "Your cars that fit an event now show as picture cards with name, class and PI, in career, Series, drift and drag.",
   "min_apk": 9,
-  "size": 25611280,
-  "sha256": "6a6c7238d8588c0a640263c075316b4b810aa084c1866a63fda8d336090687c0"
+  "size": 25612352,
+  "sha256": "c0cf0875c8f094d8f78d10731241fbcb8a8fbb837ff7991db4149053508a5fff"
 }
