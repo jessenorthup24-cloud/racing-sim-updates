@@ -1,6 +1,6 @@
 {
- "build": 19,
- "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-19.pck",
- "notes": "Drifts are easier to hold and to straighten out of while keeping speed. Rev on the start line and keep the needle in the green for the best launch. Hood and bumper cameras no longer sit inside the car.",
- "min_apk": 9
+  "build": 20,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-20.pck",
+  "notes": "Racing music: six original tracks (trap, Euro house, hip hop, drift phonk, UK drill, synthwave), shuffled in races and menus, with a Music volume slider in Settings.",
+  "min_apk": 9
 }
