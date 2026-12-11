@@ -1,8 +1,8 @@
 {
-  "build": 47,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-47.pck",
-  "notes": "Pick your favourite songs in Settings. Only the songs you leave on will play.",
+  "build": 48,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-48.pck",
+  "notes": "Career now tells a short story, one chapter per class, from club nights to the legends.",
   "min_apk": 9,
-  "size": 25577616,
-  "sha256": "08a64ef246adb24ae8f7f72b7e759a6d191a0c12bb53e9d460ec5fbd95ec4c39"
+  "size": 25592304,
+  "sha256": "239cbf187ff91364dc1d2c1df0ccdd5e8e5072b47b2e0deba98f17af04baae7c"
 }
