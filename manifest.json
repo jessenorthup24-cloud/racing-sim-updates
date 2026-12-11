@@ -1,6 +1,6 @@
 {
-  "build": 12,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-12.pck",
-  "notes": "Build 12: track variants in career, swipe lists, smoother showroom, one car per body, friendlier handling, outside-in racing line, smarter opponents",
+  "build": 13,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-13.pck",
+  "notes": "Build 13: decals in the garage (102 stickers, placed where you like) and ride height in tuning",
   "min_apk": 9
 }
