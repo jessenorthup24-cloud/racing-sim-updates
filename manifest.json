@@ -1,8 +1,8 @@
 {
-  "build": 46,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-46.pck",
-  "notes": "Save up to three tunes per car in Garage, Tuning, and switch between them in a test drive.",
+  "build": 47,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-47.pck",
+  "notes": "Pick your favourite songs in Settings. Only the songs you leave on will play.",
   "min_apk": 9,
-  "size": 25575200,
-  "sha256": "0452218b87325796a24283a4ae34db7006ed1364e5746bd0f61da7be3e82db4d"
+  "size": 25577616,
+  "sha256": "08a64ef246adb24ae8f7f72b7e759a6d191a0c12bb53e9d460ec5fbd95ec4c39"
 }
