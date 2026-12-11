@@ -1,6 +1,6 @@
 {
-  "build": 17,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-17.pck",
-  "notes": "Build 17: spectators along the sidelines of every track, idling, clapping and cheering",
-  "min_apk": 9
+ "build": 18,
+ "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-18.pck",
+ "notes": "Bumps and scrapes do much less damage, only hard head-on hits and fast wrecks do a lot. Repairs cost at most 12% of the car's price. Scraped paint and dents show on the car. Headlight beams start at the lamps.",
+ "min_apk": 9
 }
