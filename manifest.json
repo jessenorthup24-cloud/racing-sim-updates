@@ -1,6 +1,6 @@
 {
-  "build": 31,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-31.pck",
-  "notes": "Menus: Home shows what's up next for your car, one tap from the race. Dealer cars are easier to read, and the tilt settings only show when you steer by tilting.",
+  "build": 32,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-32.pck",
+  "notes": "Smoother frame rate: the start lights and the big wheel take far less to draw, and trees far away stop drawing. Loud moments no longer crackle, and road cars clunk softly on each upshift.",
   "min_apk": 9
 }
