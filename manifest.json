@@ -1,8 +1,8 @@
 {
-  "build": 44,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-44.pck",
-  "notes": "Polish 4: the pause menu shows the song playing and a Next song button.",
+  "build": 45,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-45.pck",
+  "notes": "Pick the AI level on each event card. Every event remembers its own level, and pay follows it.",
   "min_apk": 9,
-  "size": 25570000,
-  "sha256": "9fc4808aad9a2464caece486b0b73fef3c175b92fb3e6b25eabcaac923cc8505"
+  "size": 25571264,
+  "sha256": "01b6d50e9294a6c26b2ed824ae568b1aaa5c5f1c3f954f663677a40d3faecf6d"
 }
