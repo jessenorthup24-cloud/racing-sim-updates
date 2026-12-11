@@ -1,6 +1,6 @@
 {
-  "build": 16,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-16.pck",
-  "notes": "Build 16: smoother races on phones, cloud-shaped tyre smoke, stickers always mirror on both sides, a handbrake button, and Settings > Button layout to move and resize the touch buttons",
+  "build": 17,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-17.pck",
+  "notes": "Build 17: spectators along the sidelines of every track, idling, clapping and cheering",
   "min_apk": 9
 }
