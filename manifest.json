@@ -1,6 +1,6 @@
 {
-  "build": 23,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-23.pck",
-  "notes": "Steadier frame rate: lighter High, less physics work per frame, and the game draws less on its own when the phone can't keep up.",
+  "build": 24,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-24.pck",
+  "notes": "Series races: 11 series by car type (hatchback, coupe, GT, supercar, exotic and more), six rounds each, one class per round. Full-screen dealer with your car in the middle, filters by type and class, and sorting. Inspect your car: drag to turn round it, pinch to zoom. Car strips swipe sideways.",
   "min_apk": 9
 }
