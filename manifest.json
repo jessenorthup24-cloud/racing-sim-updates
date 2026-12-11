@@ -1,8 +1,8 @@
 {
-  "build": 56,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-56.pck",
-  "notes": "Rivals turn round after a spin instead of racing backwards",
+  "build": 57,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-57.pck",
+  "notes": "Rivals turn round on their own; leftover launch tap no longer shifts; smoother load-in",
   "min_apk": 9,
-  "size": 25613472,
-  "sha256": "929b79fd36298dfbe0822446952ade1921161ef5b8a8898f417a9786eda3f32d"
+  "size": 25620256,
+  "sha256": "02ca6ef43fb11993d91cae05f51a9776c69fc46ac4170e3381a84f6d3a17b9a0"
 }
