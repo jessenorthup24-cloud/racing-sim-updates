@@ -1,6 +1,6 @@
 {
-  "build": 30,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-30.pck",
-  "notes": "Game modes: the goal of each event stays on screen under your position and turns green while you're meeting it, hot laps show the next medal time to beat, and your ghost's lap time is the one to beat from your first lap.",
+  "build": 31,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-31.pck",
+  "notes": "Menus: Home shows what's up next for your car, one tap from the race. Dealer cars are easier to read, and the tilt settings only show when you steer by tilting.",
   "min_apk": 9
 }
