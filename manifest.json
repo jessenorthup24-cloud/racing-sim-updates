@@ -1,8 +1,8 @@
 {
-  "build": 55,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-55.pck",
-  "notes": "Your cars that fit an event now show as picture cards with name, class and PI, in career, Series, drift and drag.",
+  "build": 56,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-56.pck",
+  "notes": "Rivals turn round after a spin instead of racing backwards",
   "min_apk": 9,
-  "size": 25612352,
-  "sha256": "c0cf0875c8f094d8f78d10731241fbcb8a8fbb837ff7991db4149053508a5fff"
+  "size": 25613472,
+  "sha256": "929b79fd36298dfbe0822446952ade1921161ef5b8a8898f417a9786eda3f32d"
 }
