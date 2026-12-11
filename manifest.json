@@ -1,8 +1,8 @@
 {
-  "build": 40,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-40.pck",
-  "notes": "The Speed Demon word badge is back in the emblem picker.",
+  "build": 41,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-41.pck",
+  "notes": "Polish 1: new goals for drift medals, drag wins and finished Series (paid on the Goals page for what you've already done), XP to the next level in the header, Goals page heading, profile page menu fix, brighter Home stats.",
   "min_apk": 9,
-  "size": 25564336,
-  "sha256": "d3c5dab96a4b0a6f7dba21852a6dfd0195e3bb60d14567daffb79f57a0236701"
+  "size": 25565984,
+  "sha256": "2349f967194171f47e8c5151bd51dd35780e3ab61dcaa9a008886b64f1be5a4f"
 }
