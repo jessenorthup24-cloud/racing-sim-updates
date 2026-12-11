@@ -1,8 +1,8 @@
 {
-  "build": 45,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-45.pck",
-  "notes": "Pick the AI level on each event card. Every event remembers its own level, and pay follows it.",
+  "build": 46,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-46.pck",
+  "notes": "Save up to three tunes per car in Garage, Tuning, and switch between them in a test drive.",
   "min_apk": 9,
-  "size": 25571264,
-  "sha256": "01b6d50e9294a6c26b2ed824ae568b1aaa5c5f1c3f954f663677a40d3faecf6d"
+  "size": 25575200,
+  "sha256": "0452218b87325796a24283a4ae34db7006ed1364e5746bd0f61da7be3e82db4d"
 }
