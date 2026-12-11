@@ -1,6 +1,6 @@
 {
- "build": 18,
- "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-18.pck",
- "notes": "Bumps and scrapes do much less damage, only hard head-on hits and fast wrecks do a lot. Repairs cost at most 12% of the car's price. Scraped paint and dents show on the car. Headlight beams start at the lamps.",
+ "build": 19,
+ "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-19.pck",
+ "notes": "Drifts are easier to hold and to straighten out of while keeping speed. Rev on the start line and keep the needle in the green for the best launch. Hood and bumper cameras no longer sit inside the car.",
  "min_apk": 9
 }
