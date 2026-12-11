@@ -1,8 +1,8 @@
 {
-  "build": 42,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-42.pck",
-  "notes": "Polish 2: with manual gears an amber band on the dial shows when to change up and the gear badge flashes; finishing every career event of a class shows a tier complete banner on the results.",
+  "build": 43,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-43.pck",
+  "notes": "Polish 3: a fourth daily challenge that takes turns, a Daily Drift run one day and a Daily Drag race the next, matched to your car's class.",
   "min_apk": 9,
-  "size": 25567808,
-  "sha256": "0a696061190527efb3b37054521732f72df8af0abf6fca348cda7e929b20be69"
+  "size": 25569456,
+  "sha256": "77ce1554ae343093d3ee20e3676768e4b724609ded58655fdab04487c9385474"
 }
