@@ -1,6 +1,6 @@
 {
-  "build": 14,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-14.pck",
-  "notes": "Build 14: toon look with colour grading and a stylized sky, asphalt with sheen, speed lines, toon smoke and sparks, light trails at night, a smoother garage",
+  "build": 15,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-15.pck",
+  "notes": "Build 15: stickers on the roof and hood, mirrored side stickers, tuning presets (Agile, Stable, Drift, Top speed), and a Test drive button in the garage",
   "min_apk": 9
 }
