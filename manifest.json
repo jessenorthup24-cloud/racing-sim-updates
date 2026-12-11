@@ -1,8 +1,8 @@
 {
-  "build": 49,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-49.pck",
-  "notes": "Career tabs show your progress per class, and every car now says how it drives.",
+  "build": 50,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-50.pck",
+  "notes": "Your rival M. Varga now races you in career from the amateur class up.",
   "min_apk": 9,
-  "size": 25594224,
-  "sha256": "15a07ca5c5f6939d12598645fe4488b959ce45eb064f181820e15ff1e4210c2d"
+  "size": 25595376,
+  "sha256": "c8b9d3da6aaadf82c1380b110a5ec1db946f8c466a74506800759f29a706bf93"
 }
