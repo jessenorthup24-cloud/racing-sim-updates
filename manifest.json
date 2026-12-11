@@ -1,6 +1,6 @@
 {
-  "build": 15,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-15.pck",
-  "notes": "Build 15: stickers on the roof and hood, mirrored side stickers, tuning presets (Agile, Stable, Drift, Top speed), and a Test drive button in the garage",
+  "build": 16,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-16.pck",
+  "notes": "Build 16: smoother races on phones, cloud-shaped tyre smoke, stickers always mirror on both sides, a handbrake button, and Settings > Button layout to move and resize the touch buttons",
   "min_apk": 9
 }
