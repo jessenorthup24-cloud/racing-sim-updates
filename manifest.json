@@ -1,6 +1,6 @@
 {
-  "build": 29,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-29.pck",
-  "notes": "Career and championships: after every championship round the results show the standings, your place and the points everyone scored, and drivers level on points are split by wins. Quick race remembers your last choices, and Series cards show whether a car of yours fits the next round.",
+  "build": 30,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-30.pck",
+  "notes": "Game modes: the goal of each event stays on screen under your position and turns green while you're meeting it, hot laps show the next medal time to beat, and your ghost's lap time is the one to beat from your first lap.",
   "min_apk": 9
 }
