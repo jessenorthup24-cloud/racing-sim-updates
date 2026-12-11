@@ -1,8 +1,8 @@
 {
-  "build": 35,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-35.pck",
-  "notes": "Series cards now picture each type of car, plus your car that fits. A Series round tells you when your car is out of the class because of its upgrades. The menu is bigger and stays clear of the camera cutout.",
+  "build": 36,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-36.pck",
+  "notes": "Black showroom with floor lights round the car. Drag: Throttle turns into Shift after the launch, and the camera cuts between angles.",
   "min_apk": 9,
-  "size": 22771232,
-  "sha256": "cdc41251253609aa014c4d485bac88c02578787239905df83eda5a912bbb6346"
+  "size": 22772736,
+  "sha256": "150e0fa4c809b2714eb8c0d060387754d5cef58a09ca41fda22f4f1444667895"
 }
