@@ -1,8 +1,8 @@
 {
-  "build": 57,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-57.pck",
-  "notes": "Rivals turn round on their own; leftover launch tap no longer shifts; smoother load-in",
+  "build": 58,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-58.pck",
+  "notes": "Save photo now goes to your gallery (Pictures, Apex GT) with the Apex GT logo in the corner.",
   "min_apk": 9,
-  "size": 25620256,
-  "sha256": "02ca6ef43fb11993d91cae05f51a9776c69fc46ac4170e3381a84f6d3a17b9a0"
+  "size": 25629296,
+  "sha256": "8b0f8f5c5791ee9e19efc67b488b4db49df7c3630edfe0a7e3254d3cad4a07a9"
 }
