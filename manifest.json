@@ -1,6 +1,8 @@
 {
-  "build": 33,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-33.pck",
-  "notes": "Drag racing: five classes of head to head runs with a boss in each, a side-on view, launch in the green and timed shifts. The start rev gauge is now a dial with a needle, and the sunset sky is fixed.",
-  "min_apk": 9
+  "build": 34,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-34.pck",
+  "notes": "Updates now wait for you: a card in the menu shows what is new, with a Download button and a Restart button. The drag shift meter is a needle dial now, and the car showroom has a new studio look.",
+  "min_apk": 9,
+  "size": 22765920,
+  "sha256": "dcdc408c20bc8fe695ef3a481424969e20d42c9287996463fcbf7743224d48af"
 }
