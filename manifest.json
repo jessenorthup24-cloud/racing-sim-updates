@@ -1,8 +1,8 @@
 {
-  "build": 48,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-48.pck",
-  "notes": "Career now tells a short story, one chapter per class, from club nights to the legends.",
+  "build": 49,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-49.pck",
+  "notes": "Career tabs show your progress per class, and every car now says how it drives.",
   "min_apk": 9,
-  "size": 25592304,
-  "sha256": "239cbf187ff91364dc1d2c1df0ccdd5e8e5072b47b2e0deba98f17af04baae7c"
+  "size": 25594224,
+  "sha256": "15a07ca5c5f6939d12598645fe4488b959ce45eb064f181820e15ff1e4210c2d"
 }
