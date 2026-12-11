@@ -1,8 +1,8 @@
 {
-  "build": 52,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-52.pck",
-  "notes": "Finishing a championship now gets its own moment: a trophy, CHAMPION or your place, and your season in numbers.",
+  "build": 53,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-53.pck",
+  "notes": "Photo mode has a Save photo button: the shot goes to your gallery, in Pictures, Apex GT.",
   "min_apk": 9,
-  "size": 25601392,
-  "sha256": "66f28afe746dd8aae5fc5cd5f4a719149f15c1ce5eb2616f995d66e230ef473b"
+  "size": 25603520,
+  "sha256": "5eb569ee47744f09bf8d6ffac93447b3f5c966dba0702c8fe472d796fb413064"
 }
