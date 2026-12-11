@@ -1,8 +1,8 @@
 {
-  "build": 38,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-38.pck",
-  "notes": "Win a race and confetti cannons fire on both sides of the road with a big YOU WIN! banner. The speedometer is now one needle dial at the bottom for the launch and the whole race.",
+  "build": 39,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-39.pck",
+  "notes": "Your race winnings now count up line by line and pour into your credits. New driver profile: tap your emblem at the top of the menu to set your name and pick from 82 emblems, shown in results and on name tags over nearby rivals.",
   "min_apk": 9,
-  "size": 22826512,
-  "sha256": "e80c47bd7ab4de3f7d1ad38df37a389b5f7bbd512c9f363e2a61533c9112ba39"
+  "size": 25535600,
+  "sha256": "a24c0c2622d3f833b8dfe597b34581678da6f2caaea9dfcbb2234aeb285362c0"
 }
