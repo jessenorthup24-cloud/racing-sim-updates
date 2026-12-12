@@ -1,8 +1,8 @@
 {
-  "build": 69,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-69.pck",
-  "notes": "Photo mode in the pause menu",
+  "build": 70,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-70.pck",
+  "notes": "Car rarities with coloured cards",
   "min_apk": 9,
-  "size": 38715472,
-  "sha256": "9073751a6c65b5fdfcd0f8496cef96610028b590d1cfdca00ab29817a6691c92"
+  "size": 38723888,
+  "sha256": "83b44707fb7a9bf019f6435be4ffd6117136cac435f7a18ba67e6490bc5e0735"
 }
