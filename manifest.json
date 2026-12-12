@@ -1,8 +1,8 @@
 {
-  "build": 82,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-82.pck",
-  "notes": "Nitrous (N2O button) with flame colours, neon underglow, perfect starts keep their revs, gentler rain, quieter style counter, smooth drag needle",
+  "build": 83,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-83.pck",
+  "notes": "Cape Light Run point to point race, nitrous refills (2 uses), neon lights the road, paint on every panel, controller support, rear view mirror, results screen fits, new Dee lines, video export fix",
   "min_apk": 9,
-  "size": 38785792,
-  "sha256": "f6303da8c551c9fc6d07860053040514a34c7c43239019c7868d20b029fbd376"
+  "size": 40945728,
+  "sha256": "34f5d4cd40a13508cadb67d3be7b17a3dda84905b6feac33c567f70337cfe2ac"
 }
