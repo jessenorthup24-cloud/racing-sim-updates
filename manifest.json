@@ -1,8 +1,8 @@
 {
-  "build": 72,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-72.pck",
-  "notes": "Pause and results polish",
+  "build": 73,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-73.pck",
+  "notes": "Sharper road",
   "min_apk": 9,
-  "size": 38728784,
-  "sha256": "3e7dc79dfaca1d407adfbca600ef7880dad9ea8a6037523e5a80a89f4b0bc47b"
+  "size": 38731360,
+  "sha256": "520d2f670a5e1c3734c1a0c563088ce2169bb73da58c9548d8c2d0cd7bd4b77f"
 }
