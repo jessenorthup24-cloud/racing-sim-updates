@@ -1,8 +1,8 @@
 {
-  "build": 84,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-84.pck",
-  "notes": "Citadel Descent: downhill point to point race at dusk",
+  "build": 85,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-85.pck",
+  "notes": "Tunnel, underglow, video and mirror fixes",
   "min_apk": 9,
-  "size": 45115296,
-  "sha256": "49cd66be7365e370cfc3b9b2149d10b437db705cc3985a1355799a374576524b"
+  "size": 45132480,
+  "sha256": "bc5a09f19b8686ebf55db8454d8012edde431a0e69081a67707804b5def4ac8c"
 }
