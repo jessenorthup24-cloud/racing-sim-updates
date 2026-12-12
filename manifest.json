@@ -1,8 +1,8 @@
 {
-  "build": 96,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-96.pck",
-  "notes": "Drag rivals matched by straight-line pace, quarter mile times shown, fewer draw calls on routes",
+  "build": 97,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-97.pck",
+  "notes": "Car tags (Circuit, Drag, All-round) with a dealer filter, and the Raiden upgrade refund",
   "min_apk": 9,
-  "size": 55981296,
-  "sha256": "e51415970f63ed3f6483e461464a1a53bf2e7a7322a261e85c02f8af5fe747ce"
+  "size": 55991520,
+  "sha256": "0854aedd67dc2f0f788013570a5dab023d4a7c9c324f6e0fac45b79ea0aae713"
 }
