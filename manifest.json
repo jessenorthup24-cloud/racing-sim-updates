@@ -1,8 +1,8 @@
 {
-  "build": 61,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-61.pck",
-  "notes": "Rivals with personality: late brakers lock up, stubborn ones defend hard, nemesis and grudges",
+  "build": 62,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-62.pck",
+  "notes": "Dee on the radio: your crew chief calls the race in a British voice (Settings to turn off)",
   "min_apk": 9,
-  "size": 25637248,
-  "sha256": "bf17f97354205115fa50f75755e04129417fbececca6e1a4adbbc48452e8b2a2"
+  "size": 26118240,
+  "sha256": "da6db2cb71bbb1b58cba7116a18413f5acf94e0974181c37e029070f5b9c5e6c"
 }
