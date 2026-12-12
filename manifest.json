@@ -1,8 +1,8 @@
 {
-  "build": 85,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-85.pck",
-  "notes": "Tunnel, underglow, video and mirror fixes",
+  "build": 86,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-86.pck",
+  "notes": "Strip to Summit: neon strip to a desert lookout at night",
   "min_apk": 9,
-  "size": 45132480,
-  "sha256": "bc5a09f19b8686ebf55db8454d8012edde431a0e69081a67707804b5def4ac8c"
+  "size": 45132496,
+  "sha256": "001bde552cc1c77af50a653cf409ab02887b96d4c8ea632ca4ad893c481f85d1"
 }
