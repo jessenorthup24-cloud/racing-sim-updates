@@ -1,8 +1,8 @@
 {
-  "build": 99,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-99.pck",
-  "notes": "Car tags now show each car's strongest stat: Top speed, Acceleration, Traction, Handling or Balanced",
+  "build": 100,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-100.pck",
+  "notes": "Polish pass: fixes for lap times, class R drag dailies, drag rival names, daily reset time, career tab counts and the Bay Tunnel skyway cables",
   "min_apk": 9,
-  "size": 55991696,
-  "sha256": "44dfd90609ea968926085fddac78a8581f9b6835a65c04fbb0dbae7f6b1badd0"
+  "size": 55992064,
+  "sha256": "9a2eed3e27b8000a2ab58e448080aef8c608888accf6d80545e871fb0b71c70c"
 }
