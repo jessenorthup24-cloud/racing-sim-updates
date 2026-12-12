@@ -1,8 +1,8 @@
 {
-  "build": 62,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-62.pck",
-  "notes": "Dee on the radio: your crew chief calls the race in a British voice (Settings to turn off)",
+  "build": 63,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-63.pck",
+  "notes": "The crowd reacts: cheers and camera flashes when you pass or crash nearby, flags waving at the line",
   "min_apk": 9,
-  "size": 26118240,
-  "sha256": "da6db2cb71bbb1b58cba7116a18413f5acf94e0974181c37e029070f5b9c5e6c"
+  "size": 26271712,
+  "sha256": "ca9b239af48983beb485ba090b3a2cc6ecc816aa2d0899af4b63f02c831d97de"
 }
