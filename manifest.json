@@ -1,8 +1,8 @@
 {
-  "build": 71,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-71.pck",
-  "notes": "Helicopter rotor fix and night searchlight",
+  "build": 72,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-72.pck",
+  "notes": "Pause and results polish",
   "min_apk": 9,
-  "size": 38727744,
-  "sha256": "24b3d180458b966031114905e0b44762a0d1db8a01e49d5a03086dab446c605f"
+  "size": 38728784,
+  "sha256": "3e7dc79dfaca1d407adfbca600ef7880dad9ea8a6037523e5a80a89f4b0bc47b"
 }
