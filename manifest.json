@@ -1,8 +1,8 @@
 {
-  "build": 89,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-89.pck",
-  "notes": "Rims you buy now stay on the car after the game restarts.",
+  "build": 90,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-90.pck",
+  "notes": "Dune Coast Dash: seafront, marina, causeway, dunes, beach fort",
   "min_apk": 9,
-  "size": 53118352,
-  "sha256": "f9627a60222ea445d0569b42b81225c5a24c638aed2ef63c14c0aac7c4c8e7d0"
+  "size": 53119152,
+  "sha256": "efc22cd8e8481dc9d6ef7731289c974778e9a84f8546b8667bea5565cf226be9"
 }
