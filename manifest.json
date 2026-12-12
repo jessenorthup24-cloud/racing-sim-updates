@@ -1,8 +1,8 @@
 {
-  "build": 65,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-65.pck",
-  "notes": "Track life: a TV helicopter follows you over the circuit, and fireworks light up night races",
+  "build": 66,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-66.pck",
+  "notes": "10 cars that were built back to front now face forward",
   "min_apk": 9,
-  "size": 26527984,
-  "sha256": "5055db61969a9cf1651501d56d2685be52466ce5b11a20230365f79e7581bba5"
+  "size": 28821936,
+  "sha256": "072c39e8abe3536239dc8983c7bb4550f74a95d31b94c071b766102a6ac5c3e0"
 }
