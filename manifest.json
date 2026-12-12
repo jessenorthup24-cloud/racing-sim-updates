@@ -1,8 +1,8 @@
 {
-  "build": 94,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-94.pck",
-  "notes": "Polish part 1: route HUD and results tidied",
+  "build": 95,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-95.pck",
+  "notes": "Polish part 2: lighter distant ground for a steadier 30 fps, Wheels tab width fix",
   "min_apk": 9,
-  "size": 55967520,
-  "sha256": "961087d1b13ab8e1a9d98e2bb3f62035166471733ecbf219031ebd6cd6e4b4d1"
+  "size": 55968496,
+  "sha256": "a49fda73fbedaa5d69f5b9d02728d83760d5a581c2549318f2be9613440cc23c"
 }
