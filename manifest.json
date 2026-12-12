@@ -1,8 +1,8 @@
 {
-  "build": 86,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-86.pck",
-  "notes": "Strip to Summit: neon strip to a desert lookout at night",
+  "build": 87,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-87.pck",
+  "notes": "Bay Tunnel Express: a night run from the city through a tunnel under the bay, over the skyway bridge and through the container port.",
   "min_apk": 9,
-  "size": 45132496,
-  "sha256": "001bde552cc1c77af50a653cf409ab02887b96d4c8ea632ca4ad893c481f85d1"
+  "size": 48655616,
+  "sha256": "980d1e1507e8783f86aaa1934acecd0cc1b92a6733974d28336577f7382076bf"
 }
