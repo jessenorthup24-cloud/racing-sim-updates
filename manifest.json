@@ -1,8 +1,8 @@
 {
-  "build": 59,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-59.pck",
-  "notes": "Corners: more grip while your car is gripping, fewer spins when you lift, and the racing line's braking colours leave a little margin.",
+  "build": 60,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-60.pck",
+  "notes": "Photo mode: wheel spin blur and focus blur (Soft/Strong) around the car you're watching",
   "min_apk": 9,
-  "size": 25630048,
-  "sha256": "2ad9bfc94d5e39a9970f1df2464c7b11d02e43a109a6e9528d1f614281fe9b1e"
+  "size": 25632016,
+  "sha256": "9ea431b2922ea1e1aace5e8807cb66232674fb13894448b06aa64e7dc49ba544"
 }
