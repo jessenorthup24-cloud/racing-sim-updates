@@ -1,8 +1,8 @@
 {
-  "build": 60,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-60.pck",
-  "notes": "Photo mode: wheel spin blur and focus blur (Soft/Strong) around the car you're watching",
+  "build": 61,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-61.pck",
+  "notes": "Rivals with personality: late brakers lock up, stubborn ones defend hard, nemesis and grudges",
   "min_apk": 9,
-  "size": 25632016,
-  "sha256": "9ea431b2922ea1e1aace5e8807cb66232674fb13894448b06aa64e7dc49ba544"
+  "size": 25637248,
+  "sha256": "bf17f97354205115fa50f75755e04129417fbececca6e1a4adbbc48452e8b2a2"
 }
