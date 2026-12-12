@@ -72,6 +72,7 @@ next time the app opens. Source lives in the private Racing-sim repo.
 | packs/build-66.pck | 66 | 9 (0.2.0) | 072c39e8abe3 |
 | packs/build-67.pck | 67 | 9 (0.2.0) | e6f4d661ee65 |
 | packs/build-68.pck | 68 | 9 (0.2.0) | 0b02b9b58d82 |
+| packs/build-69.pck | 69 | 9 (0.2.0) | 9073751a6c65 |
 
 Build 9 is a new APK (0.2.0): new name, icon and splash need it. Older apps see "New app version
 out: install the latest APK". Packs from here on are patches against the 0.2.0 base.

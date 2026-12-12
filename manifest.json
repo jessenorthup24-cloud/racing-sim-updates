@@ -1,8 +1,8 @@
 {
-  "build": 68,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-68.pck",
-  "notes": "Soundtrack is EDM and hip hop only, 12 tracks",
+  "build": 69,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-69.pck",
+  "notes": "Photo mode in the pause menu",
   "min_apk": 9,
-  "size": 38705952,
-  "sha256": "0b02b9b58d8282ba36ec5f6c15bc90d6f4c6b2adbecb3ba12ffd5db30bea2896"
+  "size": 38715472,
+  "sha256": "9073751a6c65b5fdfcd0f8496cef96610028b590d1cfdca00ab29817a6691c92"
 }
