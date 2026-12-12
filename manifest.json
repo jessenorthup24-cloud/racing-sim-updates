@@ -1,8 +1,8 @@
 {
-  "build": 74,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-74.pck",
-  "notes": "Score counter: drifting, overtaking and riding the racing line earn style points, with a thin line from your car to a box that counts up.",
+  "build": 75,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-75.pck",
+  "notes": "Steady 30 fps: even frame pacing by default with a sharper picture; 60 stays in Settings.",
   "min_apk": 9,
-  "size": 38739024,
-  "sha256": "1a1f15a647fc9fec5b15be2b18f075574ef646f4acc18d07b0f9bab091edf81f"
+  "size": 38739616,
+  "sha256": "0714a55acae661375456ad009821908a11616b4ea0cc9ceb7cc27522dbcd93e5"
 }
