@@ -1,8 +1,8 @@
 {
-  "build": 83,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-83.pck",
-  "notes": "Cape Light Run point to point race, nitrous refills (2 uses), neon lights the road, paint on every panel, controller support, rear view mirror, results screen fits, new Dee lines, video export fix",
+  "build": 84,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-84.pck",
+  "notes": "Citadel Descent: downhill point to point race at dusk",
   "min_apk": 9,
-  "size": 40945728,
-  "sha256": "34f5d4cd40a13508cadb67d3be7b17a3dda84905b6feac33c567f70337cfe2ac"
+  "size": 45115296,
+  "sha256": "49cd66be7365e370cfc3b9b2149d10b437db705cc3985a1355799a374576524b"
 }
