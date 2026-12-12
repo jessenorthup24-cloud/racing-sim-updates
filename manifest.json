@@ -1,8 +1,8 @@
 {
-  "build": 63,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-63.pck",
-  "notes": "The crowd reacts: cheers and camera flashes when you pass or crash nearby, flags waving at the line",
+  "build": 64,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-64.pck",
+  "notes": "Sound around you: rivals alongside louder and bending in pitch as they pass, lockup squeal ahead, crowd roar on the last lap",
   "min_apk": 9,
-  "size": 26271712,
-  "sha256": "ca9b239af48983beb485ba090b3a2cc6ecc816aa2d0899af4b63f02c831d97de"
+  "size": 26527920,
+  "sha256": "b66d885fed9a9b4871e283d73b6797854da7d667bdfbada10ee38d65f855df54"
 }
