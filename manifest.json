@@ -1,8 +1,8 @@
 {
-  "build": 92,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-92.pck",
-  "notes": "17 blocky low-detail cars retired, owners refunded",
+  "build": 93,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-93.pck",
+  "notes": "Grand Tour: six route championship finale",
   "min_apk": 9,
-  "size": 55873392,
-  "sha256": "8dfb342645cee9f92412decba7cdeec4045445a2ad221921b2f4b6f213503a50"
+  "size": 55971248,
+  "sha256": "06806ce1aca84223678d74ed0e528c70623d19887366fb39b536133544b803d6"
 }
