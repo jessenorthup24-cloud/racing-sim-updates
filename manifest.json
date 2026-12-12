@@ -1,8 +1,8 @@
 {
-  "build": 90,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-90.pck",
-  "notes": "Dune Coast Dash: seafront, marina, causeway, dunes, beach fort",
+  "build": 91,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-91.pck",
+  "notes": "Sponsor banners and billboards around every track",
   "min_apk": 9,
-  "size": 53119152,
-  "sha256": "efc22cd8e8481dc9d6ef7731289c974778e9a84f8546b8667bea5565cf226be9"
+  "size": 55922704,
+  "sha256": "c2f57df765e89524190ad1b773ba151c45110a4955c6c73c29377b1973f40ef2"
 }
