@@ -1,8 +1,8 @@
 {
-  "build": 95,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-95.pck",
-  "notes": "Polish part 2: lighter distant ground for a steadier 30 fps, Wheels tab width fix",
+  "build": 96,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-96.pck",
+  "notes": "Drag rivals matched by straight-line pace, quarter mile times shown, fewer draw calls on routes",
   "min_apk": 9,
-  "size": 55968496,
-  "sha256": "a49fda73fbedaa5d69f5b9d02728d83760d5a581c2549318f2be9613440cc23c"
+  "size": 55981296,
+  "sha256": "e51415970f63ed3f6483e461464a1a53bf2e7a7322a261e85c02f8af5fe747ce"
 }
