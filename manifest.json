@@ -1,8 +1,8 @@
 {
-  "build": 80,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-80.pck",
-  "notes": "Steadier 30 fps: lighter rival drivers, no first-time stutters at the start or first crash, smoother damage in pile-ups, calmer dynamic resolution",
+  "build": 81,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-81.pck",
+  "notes": "Garage keeps its size on every tab, dealer stray bar fixed, Dee's radio carries over the engines",
   "min_apk": 9,
-  "size": 38769424,
-  "sha256": "0e2a78c5c15ba3ab6fdc6e1b9fdcbc4413688a0b1d107abe3b9b688675deb776"
+  "size": 38769744,
+  "sha256": "bb6dd187e8952e79f1618373dc92fa5179482d755861f5f1eab8d2943c058fc6"
 }
