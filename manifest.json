@@ -1,8 +1,8 @@
 {
-  "build": 88,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-88.pck",
-  "notes": "Ridgeline Lakes, a lake village to ridge lodge run, and a Wheels tab in the garage with a rim from every car.",
+  "build": 89,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-89.pck",
+  "notes": "Rims you buy now stay on the car after the game restarts.",
   "min_apk": 9,
-  "size": 50499568,
-  "sha256": "6cd2f0f3630c8eb43ed16527207dce52f25633a6f0c4fcc4b03151c204ea6bef"
+  "size": 53118352,
+  "sha256": "f9627a60222ea445d0569b42b81225c5a24c638aed2ef63c14c0aac7c4c8e7d0"
 }
