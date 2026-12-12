@@ -1,8 +1,8 @@
 {
-  "build": 73,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-73.pck",
-  "notes": "Sharper road",
+  "build": 74,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-74.pck",
+  "notes": "Score counter: drifting, overtaking and riding the racing line earn style points, with a thin line from your car to a box that counts up.",
   "min_apk": 9,
-  "size": 38731360,
-  "sha256": "520d2f670a5e1c3734c1a0c563088ce2169bb73da58c9548d8c2d0cd7bd4b77f"
+  "size": 38739024,
+  "sha256": "1a1f15a647fc9fec5b15be2b18f075574ef646f4acc18d07b0f9bab091edf81f"
 }
