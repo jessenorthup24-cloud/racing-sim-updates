@@ -1,8 +1,8 @@
 {
-  "build": 98,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-98.pck",
-  "notes": "Fairer car tags: top cars in each class now tagged",
+  "build": 99,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-99.pck",
+  "notes": "Car tags now show each car's strongest stat: Top speed, Acceleration, Traction, Handling or Balanced",
   "min_apk": 9,
-  "size": 55991472,
-  "sha256": "9da9edf94ab2432ad3c1fd2ad6f7993d1a925f004250b2e0a25b2c9a68b4ce56"
+  "size": 55991696,
+  "sha256": "44dfd90609ea968926085fddac78a8581f9b6835a65c04fbb0dbae7f6b1badd0"
 }
