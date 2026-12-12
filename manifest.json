@@ -1,8 +1,8 @@
 {
-  "build": 79,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-79.pck",
-  "notes": "Style points pay credits; cuts, contact and damage take points off",
+  "build": 80,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-80.pck",
+  "notes": "Steadier 30 fps: lighter rival drivers, no first-time stutters at the start or first crash, smoother damage in pile-ups, calmer dynamic resolution",
   "min_apk": 9,
-  "size": 38766368,
-  "sha256": "da1ef027fae2137c0adaf01b27d323d9bcab7253a20b11f5d21b62228be6f7b6"
+  "size": 38769424,
+  "sha256": "0e2a78c5c15ba3ab6fdc6e1b9fdcbc4413688a0b1d107abe3b9b688675deb776"
 }
