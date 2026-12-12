@@ -1,8 +1,8 @@
 {
-  "build": 81,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-81.pck",
-  "notes": "Garage keeps its size on every tab, dealer stray bar fixed, Dee's radio carries over the engines",
+  "build": 82,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-82.pck",
+  "notes": "Nitrous (N2O button) with flame colours, neon underglow, perfect starts keep their revs, gentler rain, quieter style counter, smooth drag needle",
   "min_apk": 9,
-  "size": 38769744,
-  "sha256": "bb6dd187e8952e79f1618373dc92fa5179482d755861f5f1eab8d2943c058fc6"
+  "size": 38785792,
+  "sha256": "f6303da8c551c9fc6d07860053040514a34c7c43239019c7868d20b029fbd376"
 }
