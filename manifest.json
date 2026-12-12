@@ -1,8 +1,8 @@
 {
-  "build": 66,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-66.pck",
-  "notes": "10 cars that were built back to front now face forward",
+  "build": 67,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-67.pck",
+  "notes": "Menus and showroom polish",
   "min_apk": 9,
-  "size": 28821936,
-  "sha256": "072c39e8abe3536239dc8983c7bb4550f74a95d31b94c071b766102a6ac5c3e0"
+  "size": 28822256,
+  "sha256": "e6f4d661ee6578909b44ecd4eca4f4b0c41c62550832c96737b6eff36b9f9694"
 }
