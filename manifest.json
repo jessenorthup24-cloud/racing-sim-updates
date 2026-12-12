@@ -1,8 +1,8 @@
 {
-  "build": 91,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-91.pck",
-  "notes": "Sponsor banners and billboards around every track",
+  "build": 92,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-92.pck",
+  "notes": "17 blocky low-detail cars retired, owners refunded",
   "min_apk": 9,
-  "size": 55922704,
-  "sha256": "c2f57df765e89524190ad1b773ba151c45110a4955c6c73c29377b1973f40ef2"
+  "size": 55873392,
+  "sha256": "8dfb342645cee9f92412decba7cdeec4045445a2ad221921b2f4b6f213503a50"
 }
