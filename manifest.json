@@ -1,8 +1,8 @@
 {
-  "build": 78,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-78.pck",
-  "notes": "Replays can be saved as videos in your gallery",
+  "build": 79,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-79.pck",
+  "notes": "Style points pay credits; cuts, contact and damage take points off",
   "min_apk": 9,
-  "size": 38761392,
-  "sha256": "e7137b5445a12a04b22898ed05dceb24b6a2cee3e88be31acee2ae93d56dcf8a"
+  "size": 38766368,
+  "sha256": "da1ef027fae2137c0adaf01b27d323d9bcab7253a20b11f5d21b62228be6f7b6"
 }
