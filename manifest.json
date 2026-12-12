@@ -1,8 +1,8 @@
 {
-  "build": 93,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-93.pck",
-  "notes": "Grand Tour: six route championship finale",
+  "build": 94,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-94.pck",
+  "notes": "Polish part 1: route HUD and results tidied",
   "min_apk": 9,
-  "size": 55971248,
-  "sha256": "06806ce1aca84223678d74ed0e528c70623d19887366fb39b536133544b803d6"
+  "size": 55967520,
+  "sha256": "961087d1b13ab8e1a9d98e2bb3f62035166471733ecbf219031ebd6cd6e4b4d1"
 }
