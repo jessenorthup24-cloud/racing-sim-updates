@@ -1,8 +1,8 @@
 {
-  "build": 97,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-97.pck",
-  "notes": "Car tags (Circuit, Drag, All-round) with a dealer filter, and the Raiden upgrade refund",
+  "build": 98,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-98.pck",
+  "notes": "Fairer car tags: top cars in each class now tagged",
   "min_apk": 9,
-  "size": 55991520,
-  "sha256": "0854aedd67dc2f0f788013570a5dab023d4a7c9c324f6e0fac45b79ea0aae713"
+  "size": 55991472,
+  "sha256": "9da9edf94ab2432ad3c1fd2ad6f7993d1a925f004250b2e0a25b2c9a68b4ce56"
 }
