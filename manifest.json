@@ -1,8 +1,8 @@
 {
-  "build": 64,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-64.pck",
-  "notes": "Sound around you: rivals alongside louder and bending in pitch as they pass, lockup squeal ahead, crowd roar on the last lap",
+  "build": 65,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-65.pck",
+  "notes": "Track life: a TV helicopter follows you over the circuit, and fireworks light up night races",
   "min_apk": 9,
-  "size": 26527920,
-  "sha256": "b66d885fed9a9b4871e283d73b6797854da7d667bdfbada10ee38d65f855df54"
+  "size": 26527984,
+  "sha256": "5055db61969a9cf1651501d56d2685be52466ce5b11a20230365f79e7581bba5"
 }
