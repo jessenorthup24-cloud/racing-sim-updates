@@ -1,8 +1,8 @@
 {
-  "build": 75,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-75.pck",
-  "notes": "Steady 30 fps: even frame pacing by default with a sharper picture; 60 stays in Settings.",
+  "build": 76,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-76.pck",
+  "notes": "Free camera in photo mode and replays; smoke, sparks and light trails now show in photos and replays.",
   "min_apk": 9,
-  "size": 38739616,
-  "sha256": "0714a55acae661375456ad009821908a11616b4ea0cc9ceb7cc27522dbcd93e5"
+  "size": 38748608,
+  "sha256": "5f82b3b9214ecc9afbc0a06fe33f6422d3aabac747e0abda6a26d8de90a75aa2"
 }
