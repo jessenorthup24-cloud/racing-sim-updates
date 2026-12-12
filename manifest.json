@@ -1,8 +1,8 @@
 {
-  "build": 77,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-77.pck",
-  "notes": "Always 30: the game runs at a locked, evenly paced 30 fps and frame rate is no longer a setting.",
+  "build": 78,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-78.pck",
+  "notes": "Replays can be saved as videos in your gallery",
   "min_apk": 9,
-  "size": 38748272,
-  "sha256": "a17650b34fa23e1d1892f5fd85a41f94b5de58d896dece16c109a15b0ac33f8e"
+  "size": 38761392,
+  "sha256": "e7137b5445a12a04b22898ed05dceb24b6a2cee3e88be31acee2ae93d56dcf8a"
 }
