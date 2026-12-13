@@ -1,8 +1,8 @@
 {
-  "build": 117,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-117.pck",
-  "notes": "Stunt Park is open: a free drive lot with a mega ramp, an Only Up climb up a tower, jump lanes and a plaza. Find it in the Garage or at the top of Test drive.",
+  "build": 118,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-118.pck",
+  "notes": "The Rally tile on the Race screen gets its picture: a hatchback kicking up dust on Pinewood Pass.",
   "min_apk": 9,
-  "size": 62052208,
-  "sha256": "420f971879c192884f1faf3f7a785e924b2e27c0042f423dddbf8adfd761d087"
+  "size": 62070592,
+  "sha256": "27cf4679a65ac3211574d0ebe71c9b77dade3f28f3cc7d3e8b9a7081249f2917"
 }
