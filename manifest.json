@@ -1,8 +1,8 @@
 {
-  "build": 103,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-103.pck",
-  "notes": "Upgrades no longer push a car out of its class. A stock car sits low in its class and a fully upgraded one near the top, so your upgraded cars can still enter their class's events",
+  "build": 104,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-104.pck",
+  "notes": "Rivals remember you: grudges carry from race to race, the driver with the biggest one becomes your nemesis with a camera cut and a call from Dee, and rivals with a grudge learn your braking points",
   "min_apk": 9,
-  "size": 56011552,
-  "sha256": "c001a9d4d964d7827aa0334f74e6c40318539d798c044c364abe8071129120e2"
+  "size": 56209600,
+  "sha256": "a2cc35f257929bfa0df8c9ba602483bb55633f19120a18b9d311c981ee360d47"
 }
