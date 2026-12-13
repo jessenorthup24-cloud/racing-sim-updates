@@ -1,8 +1,8 @@
 {
-  "build": 106,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-106.pck",
-  "notes": "Cockpit view: a new in-car camera with detailed interiors for every car, luxury cabins for exotics, race cockpits with a cage, live gauges, a turning wheel with the driver's hands on it, and rain on the windscreen",
+  "build": 107,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-107.pck",
+  "notes": "Cockpit polish: the wheel and arms now turn the way you steer, the mirror shows the cars behind you, a narrower cockpit view, and interiors reworked from real cars (bigger dials, wood dash in classics, darker exotic dash)",
   "min_apk": 9,
-  "size": 56621552,
-  "sha256": "29e3967db226bab5ee65a4677fa438d951310d1451bc6c8da9c04a9f641c756c"
+  "size": 56624896,
+  "sha256": "f95bfdfcdc694e644ade7d0f447994c701ee6619b5ad53a6e6ecad699dff8d79"
 }
