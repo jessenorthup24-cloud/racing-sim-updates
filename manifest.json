@@ -1,8 +1,8 @@
 {
-  "build": 104,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-104.pck",
-  "notes": "Rivals remember you: grudges carry from race to race, the driver with the biggest one becomes your nemesis with a camera cut and a call from Dee, and rivals with a grudge learn your braking points",
+  "build": 105,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-105.pck",
+  "notes": "Polish: the daily challenges card on Home always fits the screen, and photo mode wheel blur now sits on each wheel and builds smoothly with speed",
   "min_apk": 9,
-  "size": 56209600,
-  "sha256": "a2cc35f257929bfa0df8c9ba602483bb55633f19120a18b9d311c981ee360d47"
+  "size": 56213296,
+  "sha256": "7c3e4f7a136a32045bef89cfa35f5ce187eb522863ac13f9b9303dbd611f5599"
 }
