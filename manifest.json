@@ -1,8 +1,8 @@
 {
-  "build": 114,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-114.pck",
-  "notes": "Helmet cam: the cockpit view looks out through a helmet, with the cabin softly out of focus and the road sharp. Fixed a black line on the lower windscreen and a dark wedge by the left mirror.",
+  "build": 115,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-115.pck",
+  "notes": "The Race screen has a picture on every mode tile: Career, Series, Drag, Drift and Quick race each show a moment from the game.",
   "min_apk": 9,
-  "size": 59951744,
-  "sha256": "290f7d52baa47a02bff812cc97c93dd6eaa0e76533b79efeadeabdefe8af176b"
+  "size": 60064912,
+  "sha256": "092c27770d7fea04816a6456e258611a677a3828a1554d26c339f033dc559350"
 }
