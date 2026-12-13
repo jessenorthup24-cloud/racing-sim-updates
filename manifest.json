@@ -1,8 +1,8 @@
 {
-  "build": 109,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-109.pck",
-  "notes": "Cockpit: tighter view so the road through the windscreen is bigger, and the hands turn with the steering wheel.",
+  "build": 110,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-110.pck",
+  "notes": "ATR Motorsport: the game's new name, logo and key art on the title, loading screens, menus, photos and the start gantry.",
   "min_apk": 9,
-  "size": 56627168,
-  "sha256": "66034805877d3833c80ad07dbd52a4c4e0125159ab5f323feef30f3fd0c3f0c9"
+  "size": 59937680,
+  "sha256": "0483379aa840c25932095e2545e3272cba7494ce27179afc0a93920499c7a937"
 }

@@ -1,6 +1,6 @@
-# Apex GT updates (formerly APEXLINE)
+# ATR Motorsport updates (formerly Apex GT and APEXLINE)
 
-Over-the-air update packs for the Apex GT Android app. On launch the game reads
+Over-the-air update packs for the ATR Motorsport Android app. On launch the game reads
 `manifest.json` here (raw), downloads `packs/build-N.pck` in the background, and applies it the
 next time the app opens. Source lives in the private Racing-sim repo.
 
@@ -9,6 +9,7 @@ next time the app opens. Source lives in the private Racing-sim repo.
 | 0.1.2 | 3 | f42f0ef10bc18aa221970c8e526e2f7f6c7d19df |
 | 0.1.3 | 4 | 8bfdc64ae75fc1b47fa7b15a5e8c7a0e5c0cae6f |
 | 0.2.0 | 9 | 72828f05f2a10e116c6146d455df1bce19fa36ff |
+| 0.3.0 | 110 | 4af855d4879cb638b7d406ebfd8913764a7645b9 (ATR Motorsport name and icon; packs stay patches against the 0.2.0 base so they apply to both APKs) |
 
 | Pack | Build | Needs APK build | Source commit |
 |---|---|---|---|
@@ -113,6 +114,7 @@ next time the app opens. Source lives in the private Racing-sim repo.
 | packs/build-107.pck | 107 | 9 (0.2.0) | c39559a7b044 |
 | packs/build-108.pck | 108 | 9 (0.2.0) | bf14b0d29a89 |
 | packs/build-109.pck | 109 | 9 (0.2.0) | a08e932049fe |
+| packs/build-110.pck | 110 | 9 (0.2.0) | 4af855d4879c |
 
 Build 9 is a new APK (0.2.0): new name, icon and splash need it. Older apps see "New app version
 out: install the latest APK". Packs from here on are patches against the 0.2.0 base.
