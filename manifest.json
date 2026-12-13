@@ -1,8 +1,8 @@
 {
-  "build": 101,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-101.pck",
-  "notes": "Cleaner menus: a Race screen for every mode, gold daily challenges with a countdown, a full screen garage, and a look-behind button in place of the rear view mirror",
+  "build": 102,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-102.pck",
+  "notes": "Racing lines now go wide into each bend, clip the apex and run wide on the way out, and the AI is quicker on them. The invisible wall at the Old City castle hairpin is gone",
   "min_apk": 9,
-  "size": 56002672,
-  "sha256": "2195338191f8abdef626a462ed10e15169db962d72604c2513e0f819e61140f4"
+  "size": 56003280,
+  "sha256": "3c9034321cc2761be219f3b0922eeb9657bc2bb2a3a3d9a6f9e77106ffad1588"
 }
