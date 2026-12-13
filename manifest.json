@@ -1,8 +1,8 @@
 {
-  "build": 110,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-110.pck",
-  "notes": "ATR Motorsport: the game's new name, logo and key art on the title, loading screens, menus, photos and the start gantry.",
+  "build": 111,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-111.pck",
+  "notes": "Steering wheel and vibration: pick Wheel under Settings > Steering for a wheel you turn with your thumb, and feel crashes, contact, kerbs and slides (Settings > Vibration).",
   "min_apk": 9,
-  "size": 59937680,
-  "sha256": "0483379aa840c25932095e2545e3272cba7494ce27179afc0a93920499c7a937"
+  "size": 59945024,
+  "sha256": "12b8c62ec08049fb702c9a04c64fccd1557cdb9f36a17d76085dec2e5e4b26c7"
 }
