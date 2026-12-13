@@ -1,8 +1,8 @@
 {
-  "build": 112,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-112.pck",
-  "notes": "Smoother rain races: the game no longer gets stuck at a low frame rate after one slow moment, and wheel spray only runs near your car.",
+  "build": 113,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-113.pck",
+  "notes": "Launch revs and engine shake: revving on the line sounds fuller and louder (most in drag runs), cars shake on their engines while idling and revving, and every car has its own green launch zone.",
   "min_apk": 9,
-  "size": 59946512,
-  "sha256": "5b9de9ec997b77f3f44494fcd5244e4879d7c5dddc657b6cd7446b3f54215aea"
+  "size": 59948816,
+  "sha256": "e2df0d84a1b36b71ce874f7fa6a8e9e893b7652f7363129b187320203d051f5e"
 }
