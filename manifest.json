@@ -1,8 +1,8 @@
 {
-  "build": 107,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-107.pck",
-  "notes": "Cockpit polish: the wheel and arms now turn the way you steer, the mirror shows the cars behind you, a narrower cockpit view, and interiors reworked from real cars (bigger dials, wood dash in classics, darker exotic dash)",
+  "build": 108,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-108.pck",
+  "notes": "Cockpit polish: real steering wheels with airbag pads and switch panels, drilled alloy spokes in classics, flat pillar trims, a cleaner race car window net.",
   "min_apk": 9,
-  "size": 56624896,
-  "sha256": "f95bfdfcdc694e644ade7d0f447994c701ee6619b5ad53a6e6ecad699dff8d79"
+  "size": 56626512,
+  "sha256": "b741f5eb6bbf42d55c06f24c48ae17bd1d5abe456b688b34d2ab5c99fbae900e"
 }
