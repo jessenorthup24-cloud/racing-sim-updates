@@ -1,8 +1,8 @@
 {
-  "build": 102,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-102.pck",
-  "notes": "Racing lines now go wide into each bend, clip the apex and run wide on the way out, and the AI is quicker on them. The invisible wall at the Old City castle hairpin is gone",
+  "build": 103,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-103.pck",
+  "notes": "Upgrades no longer push a car out of its class. A stock car sits low in its class and a fully upgraded one near the top, so your upgraded cars can still enter their class's events",
   "min_apk": 9,
-  "size": 56003280,
-  "sha256": "3c9034321cc2761be219f3b0922eeb9657bc2bb2a3a3d9a6f9e77106ffad1588"
+  "size": 56011552,
+  "sha256": "c001a9d4d964d7827aa0334f74e6c40318539d798c044c364abe8071129120e2"
 }
