@@ -1,8 +1,8 @@
 {
-  "build": 115,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-115.pck",
-  "notes": "The Race screen has a picture on every mode tile: Career, Series, Drag, Drift and Quick race each show a moment from the game.",
+  "build": 116,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-116.pck",
+  "notes": "Rally is here: gravel stages against the clock on Pinewood Pass, with jumps, dust, a co-driver calling the bends and 20 events to medal in. Find it on the Race screen.",
   "min_apk": 9,
-  "size": 60064912,
-  "sha256": "092c27770d7fea04816a6456e258611a677a3828a1554d26c339f033dc559350"
+  "size": 61865312,
+  "sha256": "657ede6f96fe2df788e3968e9003103c6bdb449175a813ef07920b2d9c13a1cb"
 }
