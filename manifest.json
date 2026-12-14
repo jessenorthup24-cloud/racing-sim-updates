@@ -1,8 +1,8 @@
 {
-  "build": 123,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-123.pck",
-  "notes": "Race screen: the Rally tile picture now shows the rough new stage road, a hatchback leaning on the rutted gravel with dust behind it.",
+  "build": 124,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-124.pck",
+  "notes": "Polish: rally stages now start and finish in the forest without circuit grandstands, cleaner rally stage names, a lost drag race shows both times, easier to read banner text, and a fix aimed at a rare sound crash near the end of a race.",
   "min_apk": 9,
-  "size": 62607344,
-  "sha256": "1e4db3ea35055dfdf82273d7c2cb67e462846b9b40d4db78c327b230727b9b3b"
+  "size": 62608272,
+  "sha256": "53cc1383897ecf9a8070edaa544f6be3257f3eeab39074cfceb9062c6d5e2509"
 }
