@@ -1,8 +1,8 @@
 {
-  "build": 124,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-124.pck",
-  "notes": "Polish: rally stages now start and finish in the forest without circuit grandstands, cleaner rally stage names, a lost drag race shows both times, easier to read banner text, and a fix aimed at a rare sound crash near the end of a race.",
+  "build": 125,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-125.pck",
+  "notes": "Rally stages now run through the middle of the forest, and rally drops the racing line for the co-driver's calls.",
   "min_apk": 9,
-  "size": 62608272,
-  "sha256": "53cc1383897ecf9a8070edaa544f6be3257f3eeab39074cfceb9062c6d5e2509"
+  "size": 64421008,
+  "sha256": "3b3dac312efcc9179880a0b188bb4fb7b4ecf54523a70a299276eb5c9418f4e1"
 }
