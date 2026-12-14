@@ -1,8 +1,8 @@
 {
-  "build": 129,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-129.pck",
-  "notes": "Cockpit: the rear-view mirror now shows the real world behind on every track, and both hands stay on the wheel at full lock.",
+  "build": 130,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-130.pck",
+  "notes": "Limited event: drift 1,000,000 points by the end of Dec 28 to win the legendary ATR Hoon-again",
   "min_apk": 9,
-  "size": 64831296,
-  "sha256": "1fa0e9892b84ac9413fc6e59dc0bb89a969e8f9baef32421dffde46bfccd17ff"
+  "size": 66327184,
+  "sha256": "02dcf863c1c812a63fb5894a84887758fe1eaf79ca4c319e9211737da7db02fe"
 }
