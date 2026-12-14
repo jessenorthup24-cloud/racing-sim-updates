@@ -1,8 +1,8 @@
 {
-  "build": 122,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-122.pck",
-  "notes": "Rally: the stage road is rough now, with crowned and off-camber sections, banked bends, berms, crests, potholes and boulders. Real suspension soaks up the bumps, no fake shake.",
+  "build": 123,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-123.pck",
+  "notes": "Race screen: the Rally tile picture now shows the rough new stage road, a hatchback leaning on the rutted gravel with dust behind it.",
   "min_apk": 9,
-  "size": 62607776,
-  "sha256": "6bcc6d6615ba07f96f2596aab6af710083f584290684c36d299c9de4d81053e5"
+  "size": 62607344,
+  "sha256": "1e4db3ea35055dfdf82273d7c2cb67e462846b9b40d4db78c327b230727b9b3b"
 }
