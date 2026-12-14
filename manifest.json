@@ -1,8 +1,8 @@
 {
-  "build": 125,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-125.pck",
-  "notes": "Rally stages now run through the middle of the forest, and rally drops the racing line for the co-driver's calls.",
+  "build": 126,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-126.pck",
+  "notes": "Tuning presets are now worked out for each car: Agile, Stable, Drift and Top speed each show what they change on your car and what that does.",
   "min_apk": 9,
-  "size": 64421008,
-  "sha256": "3b3dac312efcc9179880a0b188bb4fb7b4ecf54523a70a299276eb5c9418f4e1"
+  "size": 64822928,
+  "sha256": "b5988cf0ef1979a7dcbdfa75bdd2ce3770714eca48be533cf24e548ed78e4a05"
 }
