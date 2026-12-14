@@ -1,8 +1,8 @@
 {
-  "build": 118,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-118.pck",
-  "notes": "The Rally tile on the Race screen gets its picture: a hatchback kicking up dust on Pinewood Pass.",
+  "build": 119,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-119.pck",
+  "notes": "Pinewood Pass is a real forest stage now: hills, a ridge and a creek gorge, thick forest, rock cuttings, fences, crowds behind tape and chevron boards. Gravel feels like gravel (looser, slidier, bumpy). The reset button works with a thumb on the throttle and puts you back upright on the road.",
   "min_apk": 9,
-  "size": 62070592,
-  "sha256": "27cf4679a65ac3211574d0ebe71c9b77dade3f28f3cc7d3e8b9a7081249f2917"
+  "size": 62591616,
+  "sha256": "7cc7de171235618e803e83ec452ffd474079801be07538d57cf139b48cb1a2d5"
 }
