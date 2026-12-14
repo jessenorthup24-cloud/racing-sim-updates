@@ -1,8 +1,8 @@
 {
-  "build": 126,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-126.pck",
-  "notes": "Tuning presets are now worked out for each car: Agile, Stable, Drift and Top speed each show what they change on your car and what that does.",
+  "build": 127,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-127.pck",
+  "notes": "Race screen: the Rally tile picture now shows the new Pinewood Pass forest, a hatchback kicking up dust between the pines.",
   "min_apk": 9,
-  "size": 64822928,
-  "sha256": "b5988cf0ef1979a7dcbdfa75bdd2ce3770714eca48be533cf24e548ed78e4a05"
+  "size": 64824576,
+  "sha256": "271d2227f9902b1c2075aea4ca2bd65fc48707d43b60e0370c730bcb9a9bf722"
 }
