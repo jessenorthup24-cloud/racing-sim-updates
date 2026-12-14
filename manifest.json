@@ -1,8 +1,8 @@
 {
-  "build": 130,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-130.pck",
-  "notes": "Limited event: drift 1,000,000 points by the end of Dec 28 to win the legendary ATR Hoon-again",
+  "build": 131,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-131.pck",
+  "notes": "New Rally tuning preset, set up for gravel stages on every car",
   "min_apk": 9,
-  "size": 66327184,
-  "sha256": "02dcf863c1c812a63fb5894a84887758fe1eaf79ca4c319e9211737da7db02fe"
+  "size": 66440448,
+  "sha256": "5c01949b94a5b7ba4e0af53c83116b553841e57d70b011d58a29a0fcb370a053"
 }
