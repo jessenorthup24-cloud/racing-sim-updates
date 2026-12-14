@@ -1,8 +1,8 @@
 {
-  "build": 120,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-120.pck",
-  "notes": "A new picture on the Rally tile, from the reworked Pinewood Pass forest stage.",
+  "build": 121,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-121.pck",
+  "notes": "Helmet cam fixed: only the inside of the car is soft now, the road and mirror stay sharp. Slimmer helmet edge, and the view turns a little into corners and slides like a head.",
   "min_apk": 9,
-  "size": 62593392,
-  "sha256": "cdea8e4f69ed962303788b2014bc1541568983c85d81b13254f5e0bb88cc984a"
+  "size": 62598560,
+  "sha256": "3273bca8ea79ed985e41c06be8e985252b33ea20a42181ddfa8a142abd484604"
 }
