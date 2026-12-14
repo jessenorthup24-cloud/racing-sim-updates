@@ -1,8 +1,8 @@
 {
-  "build": 121,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-121.pck",
-  "notes": "Helmet cam fixed: only the inside of the car is soft now, the road and mirror stay sharp. Slimmer helmet edge, and the view turns a little into corners and slides like a head.",
+  "build": 122,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-122.pck",
+  "notes": "Rally: the stage road is rough now, with crowned and off-camber sections, banked bends, berms, crests, potholes and boulders. Real suspension soaks up the bumps, no fake shake.",
   "min_apk": 9,
-  "size": 62598560,
-  "sha256": "3273bca8ea79ed985e41c06be8e985252b33ea20a42181ddfa8a142abd484604"
+  "size": 62607776,
+  "sha256": "6bcc6d6615ba07f96f2596aab6af710083f584290684c36d299c9de4d81053e5"
 }
