@@ -1,8 +1,8 @@
 {
-  "build": 128,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-128.pck",
-  "notes": "Rally: no invisible walls (only a boundary 50 m out), solid trees and rocks, more dust that lingers, rewinds in rally, no wreck chime",
+  "build": 129,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-129.pck",
+  "notes": "Cockpit: the rear-view mirror now shows the real world behind on every track, and both hands stay on the wheel at full lock.",
   "min_apk": 9,
-  "size": 64829952,
-  "sha256": "5d8250bc4410776ef0d77a9d182e96c7b5529a9d95effddb9665269edd1b516d"
+  "size": 64831296,
+  "sha256": "1fa0e9892b84ac9413fc6e59dc0bb89a969e8f9baef32421dffde46bfccd17ff"
 }
