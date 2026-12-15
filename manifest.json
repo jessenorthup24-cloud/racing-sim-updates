@@ -1,8 +1,8 @@
 {
-  "build": 138,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-138.pck",
-  "notes": "Horizon tilt for tilt steering",
+  "build": 139,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-139.pck",
+  "notes": "Easier tuning, Save button in the garage",
   "min_apk": 9,
-  "size": 64719072,
-  "sha256": "54655ef1ae4ceba7b8d4425ae499e9f5e9f891dc1527aa577d052024c8cbb2e1"
+  "size": 64726960,
+  "sha256": "0bdc2bee1c6ede1437b1557c263745fe3cfca2187918eb0d2a1e8e4122fc461f"
 }
