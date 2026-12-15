@@ -1,8 +1,8 @@
 {
-  "build": 133,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-133.pck",
-  "notes": "Rally: no more black shape behind the car, and the co-driver is louder with the engine dipping under his calls",
+  "build": 134,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-134.pck",
+  "notes": "Rally: the big earth banks along the stage are gone, the forest runs right up to the road",
   "min_apk": 9,
-  "size": 67096608,
-  "sha256": "470aab67d5ab687d2c8c03a0c106229198297174591c319c0cba3000df19e13d"
+  "size": 67096592,
+  "sha256": "5841662f435b5806623643a008e6125522068e82c56d4dcd47fbdb6ce0ac01df"
 }
