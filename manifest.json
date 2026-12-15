@@ -1,8 +1,8 @@
 {
-  "build": 140,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-140.pck",
-  "notes": "Camber in tuning and presets",
+  "build": 141,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-141.pck",
+  "notes": "Points box hangs below the car",
   "min_apk": 9,
-  "size": 64761088,
-  "sha256": "0546fbc6132b20ba17a31f3310fdffce4850f87dc9c07987c8082b4c791bdc38"
+  "size": 64761136,
+  "sha256": "79451be37a206e5697a671fe849e6fc35a7c6c14d77cc74ba3ffd2df75887acd"
 }
