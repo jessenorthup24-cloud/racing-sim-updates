@@ -1,8 +1,8 @@
 {
-  "build": 135,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-135.pck",
-  "notes": "Rally: Pinewood Pass rebuilt as a narrow, twisty forest stage with linked bends",
+  "build": 136,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-136.pck",
+  "notes": "Rally taken out of the game",
   "min_apk": 9,
-  "size": 66572992,
-  "sha256": "fd20f9e23c25c7a3fb1bc4ef10bd586abc91827dc50bf5e1b7d42d0bc16595eb"
+  "size": 64712736,
+  "sha256": "13d7312695f464a92eb257046b24d99dc9dc2e7cab61e79e0c5d397409eaa864"
 }
