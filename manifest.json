@@ -1,8 +1,8 @@
 {
-  "build": 132,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-132.pck",
-  "notes": "The main menu now opens inside a luxury garage, with your car on a lit plinth in the middle",
+  "build": 133,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-133.pck",
+  "notes": "Rally: no more black shape behind the car, and the co-driver is louder with the engine dipping under his calls",
   "min_apk": 9,
-  "size": 67095440,
-  "sha256": "fe0d39268d533266c84852464880a1259fd56a89faa79387a30d62c3c2840b67"
+  "size": 67096608,
+  "sha256": "470aab67d5ab687d2c8c03a0c106229198297174591c319c0cba3000df19e13d"
 }
