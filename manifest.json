@@ -1,8 +1,8 @@
 {
-  "build": 137,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-137.pck",
-  "notes": "Brighter garage, your cars parked in the bays",
+  "build": 138,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-138.pck",
+  "notes": "Horizon tilt for tilt steering",
   "min_apk": 9,
-  "size": 64862496,
-  "sha256": "cbc910274a1b179a104438382b5667e9cc7110c02a73f36c0a0ec5a6400346f5"
+  "size": 64719072,
+  "sha256": "54655ef1ae4ceba7b8d4425ae499e9f5e9f891dc1527aa577d052024c8cbb2e1"
 }
