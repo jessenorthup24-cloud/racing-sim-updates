@@ -1,8 +1,8 @@
 {
-  "build": 142,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-142.pck",
-  "notes": "Trophy cards: 50 collectible car cards",
+  "build": 144,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-144.pck",
+  "notes": "Graphics overhaul and heavier drifting",
   "min_apk": 9,
-  "size": 65759760,
-  "sha256": "9d0e5386410e57f30495351e89f46d6710cb8d5c77693ce58dbd51d9e9c6ed3a"
+  "size": 65778336,
+  "sha256": "abf2b64971268fc09e036ffbbbc9e6cfe54155b487bd65fb6d05df0edc729711"
 }
