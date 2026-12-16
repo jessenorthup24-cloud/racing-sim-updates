@@ -1,8 +1,8 @@
 {
-  "build": 144,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-144.pck",
-  "notes": "Graphics overhaul and heavier drifting",
+  "build": 146,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-146.pck",
+  "notes": "Walk around your garage: pick a character, desks for the dealer and trophy cards, the race board, the Lo-Fi Customs tuning shop, and natural, weighty movement",
   "min_apk": 9,
-  "size": 65778336,
-  "sha256": "abf2b64971268fc09e036ffbbbc9e6cfe54155b487bd65fb6d05df0edc729711"
+  "size": 71901760,
+  "sha256": "99d5791c85dd1a47ee92380deb35ad326aa78ba50600aa56450fa02a43b79a64"
 }
