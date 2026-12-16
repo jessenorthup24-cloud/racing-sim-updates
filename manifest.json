@@ -1,8 +1,8 @@
 {
-  "build": 147,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-147.pck",
-  "notes": "Virtual stick and gold USE button in the garage, desk screens with Back, bigger gold labels",
+  "build": 150,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-150.pck",
+  "notes": "Polish pass: camber you can see, AI drivers with their own style, a nemesis feud you can settle for a bounty, the locker picker fix, and UI, stability and performance polish",
   "min_apk": 9,
-  "size": 71907312,
-  "sha256": "cc401dd5466dedf72a04318dde11f94293d123335604d5f687d685900552d3d8"
+  "size": 71924864,
+  "sha256": "31331379d3f2b1f67eda9fc10a7491a65faa188a2ea2b4516ed52902484e92c6"
 }
