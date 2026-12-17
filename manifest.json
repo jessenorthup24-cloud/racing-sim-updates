@@ -1,8 +1,8 @@
 {
-  "build": 155,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-155.pck",
-  "notes": "Race and Tune on a car's card now take you to the race board or the Lo-Fi Customs bench, and parked cars show their stickers and underglow.",
+  "build": 156,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-156.pck",
+  "notes": "Freeway: the Escaped banner sits on the left under the score so the road stays clear, scratches stay on the paintwork (no more streaks round the headlights), and dents go in instead of bulging out.",
   "min_apk": 9,
-  "size": 92282592,
-  "sha256": "a364570f131f24de2f7f884b01ccc6c0722cc83422f3450d065c6efddeab9e88"
+  "size": 92283232,
+  "sha256": "c0ef1c3702275516e10a33be2db520ccaed22f80b74662b5d22b7cd5e2ccaa10"
 }
