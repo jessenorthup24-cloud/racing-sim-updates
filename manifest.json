@@ -1,8 +1,8 @@
 {
-  "build": 158,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-158.pck",
-  "notes": "The Race page shows the race board behind it. Lo-Fi Customs has double doors back to the garage. Underglow is a soft glow centred under the car.",
+  "build": 159,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-159.pck",
+  "notes": "Six off-road crawlers at the dealer, two of them six-wheelers. Find them under Off-roader.",
   "min_apk": 9,
-  "size": 92287104,
-  "sha256": "f16d715fc02616eb4a3e56aba02abf4534d00b74fcb251fbb63bd6274630fc99"
+  "size": 93013104,
+  "sha256": "bee94d0da1670d7a91be1b0905b0ae5325224f5e74a82711ac9ad1cc506824f3"
 }

@@ -162,3 +162,4 @@ out: install the latest APK". Packs from here on are patches against the 0.2.0 b
 | packs/build-156.pck | 156 | 9 (0.2.0) | 77bebbec0d0a |
 | packs/build-157.pck | 157 | 9 (0.2.0) | 135b1f4 (freeway exits drivable, barrier and gore noses closed) |
 | packs/build-158.pck | 158 | 9 (0.2.0) | bd9391e (race board behind Race page, customs double doors, soft underglow) |
+| packs/build-159.pck | 159 | 9 (0.2.0) | a80df20 (six off-road crawlers, two 6x6, six-wheel physics) |
