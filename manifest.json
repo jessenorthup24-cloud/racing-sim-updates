@@ -1,8 +1,8 @@
 {
-  "build": 154,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-154.pck",
-  "notes": "Hub gathered at the back of the showroom, Lo-Fi Customs doors, walk round your cars, a new car card with Drive/Tune/Race, and Manual gears with paddles, shift lights and neutral starts.",
+  "build": 155,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-155.pck",
+  "notes": "Race and Tune on a car's card now take you to the race board or the Lo-Fi Customs bench, and parked cars show their stickers and underglow.",
   "min_apk": 9,
-  "size": 92277664,
-  "sha256": "754ac01469646947e758bef6b0635fbcda9b879f192f55e4f806ac697b31c7e9"
+  "size": 92282592,
+  "sha256": "a364570f131f24de2f7f884b01ccc6c0722cc83422f3450d065c6efddeab9e88"
 }

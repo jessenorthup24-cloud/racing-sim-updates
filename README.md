@@ -155,6 +155,7 @@ next time the app opens. Source lives in the private Racing-sim repo.
 | packs/build-152.pck | 152 | 9 (0.2.0) | 161f29e (police cars, real sirens, police radio, freeway hip hop) |
 | packs/build-153.pck | 153 | 9 (0.2.0) | 43b830f (Credits page in the pause menu) |
 | packs/build-154.pck | 154 | 9 (0.2.0) | 30fe063 (hub at the back, customs doors, car card, manual paddles with neutral starts) |
+| packs/build-155.pck | 155 | 9 (0.2.0) | e20f851 (Race and Tune go to the race board and customs bench, parked cars with stickers and underglow) |
 
 Build 9 is a new APK (0.2.0): new name, icon and splash need it. Older apps see "New app version
 out: install the latest APK". Packs from here on are patches against the 0.2.0 base.
