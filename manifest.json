@@ -1,8 +1,8 @@
 {
-  "build": 152,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-152.pck",
-  "notes": "Freeway Loop: real police cars, a real US siren (wail and yelp), police radio calls, and a hip hop playlist for the freeway.",
+  "build": 153,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-153.pck",
+  "notes": "Credits page in the pause menu: every Freeway Loop song with its artist and licence, plus the siren, radio and police cars.",
   "min_apk": 9,
-  "size": 92264912,
-  "sha256": "543e1ac499ba70c41a78b7b897b5bbd003cb8b35d7cd065cba1caf46e7d5e5d0"
+  "size": 92267232,
+  "sha256": "124de2a7c89e88d43c94448ff6e4278b6d00f4c717574a30586345b549f3eb08"
 }
