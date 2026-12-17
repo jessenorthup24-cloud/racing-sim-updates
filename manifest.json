@@ -1,8 +1,8 @@
 {
-  "build": 153,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-153.pck",
-  "notes": "Credits page in the pause menu: every Freeway Loop song with its artist and licence, plus the siren, radio and police cars.",
+  "build": 154,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-154.pck",
+  "notes": "Hub gathered at the back of the showroom, Lo-Fi Customs doors, walk round your cars, a new car card with Drive/Tune/Race, and Manual gears with paddles, shift lights and neutral starts.",
   "min_apk": 9,
-  "size": 92267232,
-  "sha256": "124de2a7c89e88d43c94448ff6e4278b6d00f4c717574a30586345b549f3eb08"
+  "size": 92277664,
+  "sha256": "754ac01469646947e758bef6b0635fbcda9b879f192f55e4f806ac697b31c7e9"
 }
