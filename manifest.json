@@ -1,8 +1,8 @@
 {
-  "build": 151,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-151.pck",
-  "notes": "Freeway Loop: a 17 km desert freeway with interchanges, flyovers, real traffic and police chases. Clean driving, near misses and escapes pay. Race screen, Freeway tile.",
+  "build": 152,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-152.pck",
+  "notes": "Freeway Loop: real police cars, a real US siren (wail and yelp), police radio calls, and a hip hop playlist for the freeway.",
   "min_apk": 9,
-  "size": 74373568,
-  "sha256": "2c837439a576df68932ec4d44c5e146624b04d4e13fb1a1d89d5e2aa7c9b314e"
+  "size": 92264912,
+  "sha256": "543e1ac499ba70c41a78b7b897b5bbd003cb8b35d7cd065cba1caf46e7d5e5d0"
 }
