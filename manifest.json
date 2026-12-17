@@ -1,8 +1,8 @@
 {
-  "build": 157,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-157.pck",
-  "notes": "Freeway: every exit can be driven now. The hole where each ramp starts is closed, the roadside barrier runs unbroken, and the gore nose has a barrier and a crash cushion.",
+  "build": 158,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-158.pck",
+  "notes": "The Race page shows the race board behind it. Lo-Fi Customs has double doors back to the garage. Underglow is a soft glow centred under the car.",
   "min_apk": 9,
-  "size": 92283856,
-  "sha256": "3abbd1d142b36d19724e725c76f4b3b4f9ac453953b23cf97d3baf1b1ebf90cf"
+  "size": 92287104,
+  "sha256": "f16d715fc02616eb4a3e56aba02abf4534d00b74fcb251fbb63bd6274630fc99"
 }
