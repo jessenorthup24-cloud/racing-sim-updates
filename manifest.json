@@ -1,8 +1,8 @@
 {
-  "build": 159,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-159.pck",
-  "notes": "Six off-road crawlers at the dealer, two of them six-wheelers. Find them under Off-roader.",
+  "build": 160,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-160.pck",
+  "notes": "New: Off-Road Playground. A big free-roam map for the crawlers with forests, a river ford, a waterfall, a lake, mesas, a rock garden, dunes, an oasis, a swamp and a snowy peak. Find it on the race board, or tap Off-Road in the garage.",
   "min_apk": 9,
-  "size": 93013104,
-  "sha256": "bee94d0da1670d7a91be1b0905b0ae5325224f5e74a82711ac9ad1cc506824f3"
+  "size": 101534880,
+  "sha256": "49fe511924a7a5ce9faeec741e46ed1365d03ddbd30f8ad5f33589a2f9730787"
 }
