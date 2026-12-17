@@ -151,6 +151,7 @@ next time the app opens. Source lives in the private Racing-sim repo.
 | packs/build-146.pck | 146 | 9 (0.2.0) | 313a5d1 (includes 145) |
 | packs/build-147.pck | 147 | 9 (0.2.0) | 0eb275c |
 | packs/build-150.pck | 150 | 9 (0.2.0) | 73366a4 (includes 148, 149) |
+| packs/build-151.pck | 151 | 9 (0.2.0) | fe96e78 (Freeway Loop, police chases, QA pass) |
 
 Build 9 is a new APK (0.2.0): new name, icon and splash need it. Older apps see "New app version
 out: install the latest APK". Packs from here on are patches against the 0.2.0 base.

@@ -1,8 +1,8 @@
 {
-  "build": 150,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-150.pck",
-  "notes": "Polish pass: camber you can see, AI drivers with their own style, a nemesis feud you can settle for a bounty, the locker picker fix, and UI, stability and performance polish",
+  "build": 151,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-151.pck",
+  "notes": "Freeway Loop: a 17 km desert freeway with interchanges, flyovers, real traffic and police chases. Clean driving, near misses and escapes pay. Race screen, Freeway tile.",
   "min_apk": 9,
-  "size": 71924864,
-  "sha256": "31331379d3f2b1f67eda9fc10a7491a65faa188a2ea2b4516ed52902484e92c6"
+  "size": 74373568,
+  "sha256": "2c837439a576df68932ec4d44c5e146624b04d4e13fb1a1d89d5e2aa7c9b314e"
 }
