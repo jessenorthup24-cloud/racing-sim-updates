@@ -1,8 +1,8 @@
 {
-  "build": 156,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-156.pck",
-  "notes": "Freeway: the Escaped banner sits on the left under the score so the road stays clear, scratches stay on the paintwork (no more streaks round the headlights), and dents go in instead of bulging out.",
+  "build": 157,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-157.pck",
+  "notes": "Freeway: every exit can be driven now. The hole where each ramp starts is closed, the roadside barrier runs unbroken, and the gore nose has a barrier and a crash cushion.",
   "min_apk": 9,
-  "size": 92283232,
-  "sha256": "c0ef1c3702275516e10a33be2db520ccaed22f80b74662b5d22b7cd5e2ccaa10"
+  "size": 92283856,
+  "sha256": "3abbd1d142b36d19724e725c76f4b3b4f9ac453953b23cf97d3baf1b1ebf90cf"
 }

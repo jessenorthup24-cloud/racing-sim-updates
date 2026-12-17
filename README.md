@@ -160,3 +160,4 @@ next time the app opens. Source lives in the private Racing-sim repo.
 Build 9 is a new APK (0.2.0): new name, icon and splash need it. Older apps see "New app version
 out: install the latest APK". Packs from here on are patches against the 0.2.0 base.
 | packs/build-156.pck | 156 | 9 (0.2.0) | 77bebbec0d0a |
+| packs/build-157.pck | 157 | 9 (0.2.0) | 135b1f4 (freeway exits drivable, barrier and gore noses closed) |
