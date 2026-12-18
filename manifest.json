@@ -1,8 +1,8 @@
 {
-  "build": 170,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-170.pck",
-  "notes": "4LO now has real pulling power (it was stuck on the rev limiter). New Slickrock Desert and Redwall Canyon: sandstone fins and domes, rock ledges to crawl, and three ledge staircases out of the canyon (easy, medium, hard).",
+  "build": 171,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-171.pck",
+  "notes": "Off-road polish round 1: stickier mud that bogs you if you floor it, deeper ruts, damp dark trails, thicker earthier grass, rock gardens, less pop-in, warmer haze",
   "min_apk": 161,
-  "size": 12463360,
-  "sha256": "c7f13bda04ee851bd068252a2c1220886e1c5ccdc03b17fc14584bceeda98ba1"
+  "size": 14560048,
+  "sha256": "1ac04e41a5533a2168a7ad1f42f65fafade501f177a3fff5ffbb7e7e0d058a89"
 }
