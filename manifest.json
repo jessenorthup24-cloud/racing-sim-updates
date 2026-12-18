@@ -1,8 +1,8 @@
 {
-  "build": 168,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-168.pck",
-  "notes": "Mesa Sunburst: the axle links no longer spin with the wheels.",
+  "build": 169,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-169.pck",
+  "notes": "Off-road: real mud that you sink and dig into, a pool under Granite Falls, aim the winch at any anchor around you, solid logs, bushes that push back, fewer trees, sand, rock and deep snow, skinny trails, mud, dust and snow that stick to your truck",
   "min_apk": 161,
-  "size": 11738640,
-  "sha256": "50cdc7daaf50eeed0d6a6e0cfc4fc3ea53d585070daa5da04bd23e764e2d1f3a"
+  "size": 12183600,
+  "sha256": "eb28a9610b0df29210482bb7016bbcc3cfa2c8a8a891ea4c809f147fd94feef8"
 }

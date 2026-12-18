@@ -173,3 +173,4 @@ Build 161 is a new APK (0.4.0, signed with a new key; uninstall the old app firs
 | packs/build-166.pck | 166 | 161 (0.4.0) | 8d9c321 (off-road truck undersides, version label) |
 | packs/build-167.pck | 167 | 161 (0.4.0) | e572426 (new Off-Road Playground map, crawler handling, Lo-Fi Crawler) |
 | packs/build-168.pck | 168 | 161 (0.4.0) | 747a483 (Sunburst axle links no longer spin with the wheels) |
+| packs/build-169.pck | 169 | 161 (0.4.0) | 224dce0 (mud, falls pool, winch picker, solid logs, ground variety) |
