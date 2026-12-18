@@ -171,3 +171,4 @@ Build 161 is a new APK (0.4.0, signed with a new key; uninstall the old app firs
 | packs/build-164.pck | 164 | 161 (0.4.0) | 536813a (performance pass: frame pacing reset, lighter traffic, wrecks and HUD) |
 | packs/build-165.pck | 165 | 161 (0.4.0) | 797e040 (Off-Road Playground QA and polish) |
 | packs/build-166.pck | 166 | 161 (0.4.0) | 8d9c321 (off-road truck undersides, version label) |
+| packs/build-167.pck | 167 | 161 (0.4.0) | e572426 (new Off-Road Playground map, crawler handling, Lo-Fi Crawler) |
