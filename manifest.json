@@ -1,8 +1,8 @@
 {
-  "build": 169,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-169.pck",
-  "notes": "Off-road: real mud that you sink and dig into, a pool under Granite Falls, aim the winch at any anchor around you, solid logs, bushes that push back, fewer trees, sand, rock and deep snow, skinny trails, mud, dust and snow that stick to your truck",
+  "build": 170,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-170.pck",
+  "notes": "4LO now has real pulling power (it was stuck on the rev limiter). New Slickrock Desert and Redwall Canyon: sandstone fins and domes, rock ledges to crawl, and three ledge staircases out of the canyon (easy, medium, hard).",
   "min_apk": 161,
-  "size": 12183600,
-  "sha256": "eb28a9610b0df29210482bb7016bbcc3cfa2c8a8a891ea4c809f147fd94feef8"
+  "size": 12463360,
+  "sha256": "c7f13bda04ee851bd068252a2c1220886e1c5ccdc03b17fc14584bceeda98ba1"
 }
