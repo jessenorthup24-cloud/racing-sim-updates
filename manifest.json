@@ -1,8 +1,8 @@
 {
-  "build": 172,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-172.pck",
-  "notes": "Off-road polish round 2: Creek Road is a rocky stream to crawl up, Ice River starts in the wade, Snow Bowl has wind drifts and rock outcrops, lighter grass",
+  "build": 173,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-173.pck",
+  "notes": "Off-road polish round 3: dusty red desert instead of flat orange, broken rock and thicker dry grass on the desert floor, more bare birches in the woods",
   "min_apk": 161,
-  "size": 14768976,
-  "sha256": "0408b8016dd3a96e52d49e3b5504945996460545552995eecf9c5a2cfeab5312"
+  "size": 15573712,
+  "sha256": "3e4a5c2b1f15e603bab10b4f11a2d2d058eef23be9de8684abf627e661a3ab1a"
 }

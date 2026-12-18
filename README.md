@@ -177,3 +177,4 @@ Build 161 is a new APK (0.4.0, signed with a new key; uninstall the old app firs
 | packs/build-170.pck | 170 | 161 (0.4.0) | b18fc4d (4LO power fix, Slickrock Desert, Redwall Canyon) |
 | packs/build-171.pck | 171 | 161 (0.4.0) | 90d23d3 (off-road polish round 1) |
 | packs/build-172.pck | 172 | 161 (0.4.0) | aadd2d2 (off-road polish round 2) |
+| packs/build-173.pck | 173 | 161 (0.4.0) | c5389f0 (off-road polish round 3) |
