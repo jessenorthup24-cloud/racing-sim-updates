@@ -1,8 +1,8 @@
 {
-  "build": 165,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-165.pck",
-  "notes": "Off-Road Playground polish: flags you can reach, better rock crawling, smarter winch, creeks that look like water, dust, snow powder and mist.",
+  "build": 166,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-166.pck",
+  "notes": "Off-road trucks: tyres, axles and chassis no longer show as solid black from below. Settings now shows version 0.4.0.",
   "min_apk": 161,
-  "size": 9331344,
-  "sha256": "c2f5a8f83ebcf379b77c73fbeb4627aed4172ceecffe79d735ce4b6f49846c51"
+  "size": 9452624,
+  "sha256": "cf386d835204eea82e79382c1e9a82c383847f581ae6b3fe3d44f4a9325e959a"
 }
