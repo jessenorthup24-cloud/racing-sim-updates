@@ -1,8 +1,8 @@
 {
-  "build": 173,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-173.pck",
-  "notes": "Off-road polish round 3: dusty red desert instead of flat orange, broken rock and thicker dry grass on the desert floor, more bare birches in the woods",
+  "build": 174,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-174.pck",
+  "notes": "Off-road overhaul part 1: Creek Road is a carved rocky creek with running see-through water and white water round the rocks; Mudwood's logging track is deep twin ruts with logs and leaning trees",
   "min_apk": 161,
-  "size": 15573712,
-  "sha256": "3e4a5c2b1f15e603bab10b4f11a2d2d058eef23be9de8684abf627e661a3ab1a"
+  "size": 16048768,
+  "sha256": "6d6f3fa677c4e65025d9513286f4e703b7446f52c1f699f031dcaecada6439f9"
 }
