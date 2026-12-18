@@ -167,3 +167,4 @@ out: install the latest APK". Packs from here on are patches against the 0.2.0 b
 
 Build 161 is a new APK (0.4.0, signed with a new key; uninstall the old app first). Packs from here on are patches against the 0.4.0 base (commit 941380e).
 | packs/build-162.pck | 162 | 161 (0.4.0) | b891124 (crawler physics, mud, spray, drive modes 2WD/4HI/4LO and diff lock) |
+| packs/build-163.pck | 163 | 161 (0.4.0) | ebd21c0 (map rework: canyon, river, Frost Valley, Logging Road ruts, deep mud and snow, 20 flags) |

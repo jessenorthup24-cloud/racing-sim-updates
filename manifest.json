@@ -1,8 +1,8 @@
 {
-  "build": 162,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-162.pck",
-  "notes": "Off-Road update: real crawler physics (no more bouncing or flipping on hard landings, longer suspension travel), mud with puddles and tyre tracks, soft water and mud spray, more brush, reeds and river rocks, cleaner trucks underneath with moving axles on the Sunburst and Yellowjacket, and new drive modes: tap the mode button for 2WD, 4HI or 4LO, and DIFF LOCK is its own button.",
+  "build": 163,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-163.pck",
+  "notes": "Off-Road map rework: a red rock canyon with a creek down its floor, a shallow river to ford, snowy Frost Valley with an icy creek, a rutted Logging Road and deep mud bogs where tyres sink in, snow that packs down and sprays, rock ledges and slabs to crawl, thicker brush, four new places to start from and 20 money flags in new hard-to-reach spots.",
   "min_apk": 161,
-  "size": 6225456,
-  "sha256": "cf700e57b386a33d4245d99f4bbcc3188c21ee08299c2704cf55d58677e86936"
+  "size": 9458320,
+  "sha256": "34ae9acc0a2b90125128662a9c99d71eab18caa75a1be024d4d9c968c47d4683"
 }
