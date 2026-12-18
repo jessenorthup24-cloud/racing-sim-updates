@@ -1,8 +1,8 @@
 {
-  "build": 164,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-164.pck",
-  "notes": "Performance update: if the frame rate gets stuck low while the game isn't busy, it now resets its link to the screen by itself (what leaving and reopening the app did), and traffic, wrecks and the HUD cost less each frame. The FPS overlay now splits the CPU figure into physics and drawing, and shows \"screen reset\" if a reset happened.",
+  "build": 165,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-165.pck",
+  "notes": "Off-Road Playground polish: flags you can reach, better rock crawling, smarter winch, creeks that look like water, dust, snow powder and mist.",
   "min_apk": 161,
-  "size": 9624960,
-  "sha256": "950db2a87be33c3c0f8b4a524cd3a000008af0e6025bed4e7364efce7577538f"
+  "size": 9331344,
+  "sha256": "c2f5a8f83ebcf379b77c73fbeb4627aed4172ceecffe79d735ce4b6f49846c51"
 }

@@ -169,3 +169,4 @@ Build 161 is a new APK (0.4.0, signed with a new key; uninstall the old app firs
 | packs/build-162.pck | 162 | 161 (0.4.0) | b891124 (crawler physics, mud, spray, drive modes 2WD/4HI/4LO and diff lock) |
 | packs/build-163.pck | 163 | 161 (0.4.0) | ebd21c0 (map rework: canyon, river, Frost Valley, Logging Road ruts, deep mud and snow, 20 flags) |
 | packs/build-164.pck | 164 | 161 (0.4.0) | 536813a (performance pass: frame pacing reset, lighter traffic, wrecks and HUD) |
+| packs/build-165.pck | 165 | 161 (0.4.0) | 797e040 (Off-Road Playground QA and polish) |
