@@ -1,8 +1,8 @@
 {
-  "build": 167,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-167.pck",
-  "notes": "A whole new Off-Road Playground: snow bowl, granite lake and falls, mud, red canyons and hoodoos. Crawlers now flex each wheel on its own and feel heavy and strong. New: the Lo-Fi Crawler.",
+  "build": 168,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-168.pck",
+  "notes": "Mesa Sunburst: the axle links no longer spin with the wheels.",
   "min_apk": 161,
-  "size": 11737936,
-  "sha256": "c0e34187cca4012fe753d828b8dfe3f40c3811d884ab861870fb56031501991e"
+  "size": 11738640,
+  "sha256": "50cdc7daaf50eeed0d6a6e0cfc4fc3ea53d585070daa5da04bd23e764e2d1f3a"
 }
