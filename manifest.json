@@ -1,8 +1,8 @@
 {
-  "build": 160,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-160.pck",
-  "notes": "New: Off-Road Playground. A big free-roam map for the crawlers with forests, a river ford, a waterfall, a lake, mesas, a rock garden, dunes, an oasis, a swamp and a snowy peak. Find it on the race board, or tap Off-Road in the garage.",
-  "min_apk": 9,
-  "size": 101534880,
-  "sha256": "49fe511924a7a5ce9faeec741e46ed1365d03ddbd30f8ad5f33589a2f9730787"
+  "build": 162,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-162.pck",
+  "notes": "Off-Road update: real crawler physics (no more bouncing or flipping on hard landings, longer suspension travel), mud with puddles and tyre tracks, soft water and mud spray, more brush, reeds and river rocks, cleaner trucks underneath with moving axles on the Sunburst and Yellowjacket, and new drive modes: tap the mode button for 2WD, 4HI or 4LO, and DIFF LOCK is its own button.",
+  "min_apk": 161,
+  "size": 6225456,
+  "sha256": "cf700e57b386a33d4245d99f4bbcc3188c21ee08299c2704cf55d58677e86936"
 }

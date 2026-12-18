@@ -164,3 +164,6 @@ out: install the latest APK". Packs from here on are patches against the 0.2.0 b
 | packs/build-158.pck | 158 | 9 (0.2.0) | bd9391e (race board behind Race page, customs double doors, soft underglow) |
 | packs/build-159.pck | 159 | 9 (0.2.0) | a80df20 (six off-road crawlers, two 6x6, six-wheel physics) |
 | packs/build-160.pck | 160 | 9 (0.2.0) | f3ec0a5 (Off-Road Playground map, race board tile, garage button) |
+
+Build 161 is a new APK (0.4.0, signed with a new key; uninstall the old app first). Packs from here on are patches against the 0.4.0 base (commit 941380e).
+| packs/build-162.pck | 162 | 161 (0.4.0) | b891124 (crawler physics, mud, spray, drive modes 2WD/4HI/4LO and diff lock) |
