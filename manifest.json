@@ -1,8 +1,8 @@
 {
-  "build": 163,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-163.pck",
-  "notes": "Off-Road map rework: a red rock canyon with a creek down its floor, a shallow river to ford, snowy Frost Valley with an icy creek, a rutted Logging Road and deep mud bogs where tyres sink in, snow that packs down and sprays, rock ledges and slabs to crawl, thicker brush, four new places to start from and 20 money flags in new hard-to-reach spots.",
+  "build": 164,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-164.pck",
+  "notes": "Performance update: if the frame rate gets stuck low while the game isn't busy, it now resets its link to the screen by itself (what leaving and reopening the app did), and traffic, wrecks and the HUD cost less each frame. The FPS overlay now splits the CPU figure into physics and drawing, and shows \"screen reset\" if a reset happened.",
   "min_apk": 161,
-  "size": 9458320,
-  "sha256": "34ae9acc0a2b90125128662a9c99d71eab18caa75a1be024d4d9c968c47d4683"
+  "size": 9624960,
+  "sha256": "950db2a87be33c3c0f8b4a524cd3a000008af0e6025bed4e7364efce7577538f"
 }
