@@ -1,8 +1,8 @@
 {
-  "build": 174,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-174.pck",
-  "notes": "Off-road overhaul part 1: Creek Road is a carved rocky creek with running see-through water and white water round the rocks; Mudwood's logging track is deep twin ruts with logs and leaning trees",
+  "build": 175,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-175.pck",
+  "notes": "Off-road overhaul part 2: the Ice River is a rocky stream with slippery shelf ice at its edges, the Red Ford has a deeper channel and rocks to pick round, the slot canyon has a real creek with stone steps, and sunk tyres push up a ring of mud or snow",
   "min_apk": 161,
-  "size": 16048768,
-  "sha256": "6d6f3fa677c4e65025d9513286f4e703b7446f52c1f699f031dcaecada6439f9"
+  "size": 16007008,
+  "sha256": "9d0c36fe32d42509549e656a65ff3438d1f5455da64f08ab7bf1a2881e09956d"
 }
