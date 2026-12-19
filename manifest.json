@@ -1,8 +1,8 @@
 {
-  "build": 179,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-179.pck",
-  "notes": "Off-road overhaul part 6: the rest of the trails are narrow lanes with raised edges, sunken and tilted stretches, rocks, logs, roots and pinch points; the desert lanes show as packed red dirt; much smoother at High (busy spots drew up to 1.7M triangles, now under 1.2M)",
-  "min_apk": 161,
-  "size": 15988208,
-  "sha256": "79db7501a354eda3fff404597532c73fdc41f2ce087c1c18701453f0a4f41c67"
+  "build": 180,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-180.pck",
+  "notes": "Sim Playground: the Off-Road map is now a huge simulation world with a measured mega ramp, the Sky Circuit stunt track (loop, cage tube, wall ride, hoops), the Crawler Yard (giant stairs and eight obstacles), a drift track with live scoring and a bigger Only Up. Freeway: no more traffic 360s, softer car shadows",
+  "min_apk": 179,
+  "size": 1127456,
+  "sha256": "2959ce4f50b10b962c446dff186fffaa5d430516c5d20960baa6437e3068ad08"
 }
