@@ -1,8 +1,8 @@
 {
-  "build": 180,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-180.pck",
-  "notes": "Sim Playground: the Off-Road map is now a huge simulation world with a measured mega ramp, the Sky Circuit stunt track (loop, cage tube, wall ride, hoops), the Crawler Yard (giant stairs and eight obstacles), a drift track with live scoring and a bigger Only Up. Freeway: no more traffic 360s, softer car shadows",
+  "build": 181,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-181.pck",
+  "notes": "The garage hub: no more walking, the camera glides from area to area (arrows, swipe or tap). The Playground tile has new art. In the Sim Playground a tap on a place in the Places list drops you there",
   "min_apk": 179,
-  "size": 1127456,
-  "sha256": "2959ce4f50b10b962c446dff186fffaa5d430516c5d20960baa6437e3068ad08"
+  "size": 1249328,
+  "sha256": "35b75dc12f0d1751840e1692040ee04bdc159f15a341deb48c9e0dd15713ae57"
 }

@@ -187,3 +187,4 @@ Build 161 is a new APK (0.4.0, signed with a new key; uninstall the old app firs
 
 Build 179 is a new APK (0.5.0, version code 179, signed with a new key; uninstall the old app first). Packs from here on are patches against the 0.5.0 base (commit e1953fc), min_apk 179.
 | packs/build-180.pck | 180 | 179 (0.5.0) | fdf8971 (Sim Playground replaces the Off-Road Playground; freeway spins and shadows fixed) |
+| packs/build-181.pck | 181 | 179 (0.5.0) | 014052d (hub camera tour, Playground tile, Places teleport) |
