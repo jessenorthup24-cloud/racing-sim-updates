@@ -1,8 +1,8 @@
 {
-  "build": 177,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-177.pck",
-  "notes": "Off-road overhaul part 4: Mesa Steps and the Hoodoo Plateau are flat-topped stepped red rock now, with easy, medium and hard stair lines up the face, two narrow shelf climbs and jagged boulders framing the lines",
+  "build": 178,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-178.pck",
+  "notes": "Off-road overhaul part 5: four trail junctions are now crawl obstacles with an easier way round: a steep twisting Berm Climb, a Log Bridge over a gully, a Rock Garden with easy and harder lines, and a deep rutted Mud Pit. Each has its own place sign",
   "min_apk": 161,
-  "size": 15907856,
-  "sha256": "35cd901f8ae5031c1fc1ab198b1fa69d2a585b173e18bd84a26ee4a0643cba36"
+  "size": 15900480,
+  "sha256": "bd11474f5a7b24056a5ac0ee0f5d3aa25da7b2768497f11b628d2e46e5d81699"
 }

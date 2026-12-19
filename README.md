@@ -182,3 +182,4 @@ Build 161 is a new APK (0.4.0, signed with a new key; uninstall the old app firs
 | packs/build-175.pck | 175 | 161 (0.4.0) | 7cc838f (off-road overhaul slice 2: Ice River, Red Ford, Slot creek) |
 | packs/build-176.pck | 176 | 161 (0.4.0) | c980538 (off-road overhaul slice 3: snow banks and lanes) |
 | packs/build-177.pck | 177 | 161 (0.4.0) | 8124e5d (off-road overhaul slice 4: mesa and hoodoo stepped slabs) |
+| packs/build-178.pck | 178 | 161 (0.4.0) | f815438 (off-road overhaul slice 5: junction obstacles) |
