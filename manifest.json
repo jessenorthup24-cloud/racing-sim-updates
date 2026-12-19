@@ -1,8 +1,8 @@
 {
-  "build": 176,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-176.pck",
-  "notes": "Off-road overhaul part 3: the snow trails run between wind-built drift banks with pinch points, the packed lane and the deep snow drive differently, there are icy stretches, half-buried rocks and logs, and tyre tracks show as crisp grooves",
+  "build": 177,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-177.pck",
+  "notes": "Off-road overhaul part 4: Mesa Steps and the Hoodoo Plateau are flat-topped stepped red rock now, with easy, medium and hard stair lines up the face, two narrow shelf climbs and jagged boulders framing the lines",
   "min_apk": 161,
-  "size": 16101024,
-  "sha256": "11e4ac854a69428aef2fdfa13b4df5e6dae7ed370854116eee5d45ac61799300"
+  "size": 15907856,
+  "sha256": "35cd901f8ae5031c1fc1ab198b1fa69d2a585b173e18bd84a26ee4a0643cba36"
 }
