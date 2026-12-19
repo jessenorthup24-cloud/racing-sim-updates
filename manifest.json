@@ -1,8 +1,8 @@
 {
-  "build": 175,
-  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-175.pck",
-  "notes": "Off-road overhaul part 2: the Ice River is a rocky stream with slippery shelf ice at its edges, the Red Ford has a deeper channel and rocks to pick round, the slot canyon has a real creek with stone steps, and sunk tyres push up a ring of mud or snow",
+  "build": 176,
+  "pck": "https://raw.githubusercontent.com/jessenorthup24-cloud/racing-sim-updates/main/packs/build-176.pck",
+  "notes": "Off-road overhaul part 3: the snow trails run between wind-built drift banks with pinch points, the packed lane and the deep snow drive differently, there are icy stretches, half-buried rocks and logs, and tyre tracks show as crisp grooves",
   "min_apk": 161,
-  "size": 16007008,
-  "sha256": "9d0c36fe32d42509549e656a65ff3438d1f5455da64f08ab7bf1a2881e09956d"
+  "size": 16101024,
+  "sha256": "11e4ac854a69428aef2fdfa13b4df5e6dae7ed370854116eee5d45ac61799300"
 }
